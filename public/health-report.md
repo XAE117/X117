@@ -1,24 +1,24 @@
 # SIXPM — Data Health Report
 
-_Generated 2026-12-12 14:03 UTC_
+_Generated 2026-12-13 01:48 UTC_
 
 **Status: WARNINGS** ⚠️
 
 ## Warnings (1)
 
-- **[Cinema (theaters.json)]** 3 theaters with 0 future screenings: Cinespia, Fine Arts Theatre Beverly Hills, Landmark Sunset Hollywood
+- **[Cinema (theaters.json)]** 4 theaters with 0 future screenings: Laemmle Nuart Theatre, Cinespia, Fine Arts Theatre Beverly Hills, Landmark Sunset Hollywood
 
 ## Cinema (theaters.json)
-- Last updated: 2026-12-12 (today)
-- 32 theaters tracked, 29 with future screenings
-- 2759 future screenings, horizon 23 days
-- ⚠️ 3 theaters with 0 screenings: Cinespia, Fine Arts Theatre Beverly Hills, Landmark Sunset Hollywood
+- Last updated: 2026-12-13 (today)
+- 32 theaters tracked, 28 with future screenings
+- 2629 future screenings, horizon 22 days
+- ⚠️ 4 theaters with 0 screenings: Laemmle Nuart Theatre, Cinespia, Fine Arts Theatre Beverly Hills, Landmark Sunset Hollywood
 - 4 unavailable or occasional venues monitored outside the active catalog
 
 ## Jazz (jazz-venues.json)
-- Last updated: 2026-12-12 (today)
+- Last updated: 2026-12-13 (today)
 - 11 venues, 11 with future shows
-- 297 future shows, horizon 358 days
+- 292 future shows, horizon 364 days
 
 ## Restaurants (restaurants.json)
 - Last updated: 2026-12-12 (today)
