@@ -1,24 +1,24 @@
 # SIXPM — Data Health Report
 
-_Generated 2026-12-19 04:22 UTC_
+_Generated 2026-12-19 15:24 UTC_
 
 **Status: WARNINGS** ⚠️
 
 ## Warnings (1)
 
-- **[Cinema (theaters.json)]** 3 theaters with 0 future screenings: Laemmle NoHo 7, Cinespia, Landmark Sunset Hollywood
+- **[Cinema (theaters.json)]** 2 theaters with 0 future screenings: Cinespia, Landmark Sunset Hollywood
 
 ## Cinema (theaters.json)
 - Last updated: 2026-12-19 (today)
-- 31 theaters tracked, 28 with future screenings
-- 3029 future screenings, horizon 46 days
-- ⚠️ 3 theaters with 0 screenings: Laemmle NoHo 7, Cinespia, Landmark Sunset Hollywood
-- 5 unavailable or occasional venues monitored outside the active catalog
+- 32 theaters tracked, 30 with future screenings
+- 3096 future screenings, horizon 46 days
+- ⚠️ 2 theaters with 0 screenings: Cinespia, Landmark Sunset Hollywood
+- 4 unavailable or occasional venues monitored outside the active catalog
 
 ## Jazz (jazz-venues.json)
 - Last updated: 2026-12-19 (today)
 - 9 venues, 9 with future shows
-- 271 future shows, horizon 364 days
+- 270 future shows, horizon 351 days
 
 ## Restaurants (restaurants.json)
 - Last updated: 2026-12-19 (today)
