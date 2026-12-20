@@ -1,6 +1,6 @@
 # SIXPM — Data Health Report
 
-_Generated 2026-12-20 15:01 UTC_
+_Generated 2026-12-20 15:33 UTC_
 
 **Status: WARNINGS** ⚠️
 
@@ -18,7 +18,7 @@ _Generated 2026-12-20 15:01 UTC_
 ## Jazz (jazz-venues.json)
 - Last updated: 2026-12-20 (today)
 - 10 venues, 10 with future shows
-- 266 future shows, horizon 350 days
+- 280 future shows, horizon 350 days
 
 ## Restaurants (restaurants.json)
 - Last updated: 2026-12-20 (today)
