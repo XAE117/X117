@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-20T15:01:21.752Z",
-  "lastFullScrape": "2026-12-20T15:01:21.752Z",
+  "lastUpdated": "2026-12-26T05:00:38.109Z",
+  "lastFullScrape": "2026-12-26T05:00:38.109Z",
   "newThisMonth": [
     "lielle",
     "sonmari",
@@ -25,7 +25,8 @@
     "la-s-new-restaurant-openings",
     "sushisamba",
     "amiguita",
-    "sandeomi-hamjipark"
+    "sandeomi-hamjipark",
+    "san-damian-venice"
   ],
   "restaurants": [
     {
@@ -5688,6 +5689,25 @@
       "heatScore": 2,
       "id": "bower-surf-club-santa-monica",
       "addedDate": "2026-10-10"
+    },
+    {
+      "name": "San Damian",
+      "neighborhood": "Venice",
+      "cuisine": "",
+      "description": "",
+      "reservationUrl": "https://resy.com/cities/venice-los-angeles-ca/venues/san-damian?venueId=97817",
+      "sources": [
+        {
+          "name": "Resy Hit List",
+          "url": "https://blog.resy.com/the-hit-list/la-restaurants/"
+        }
+      ],
+      "tags": [],
+      "tier": "feast",
+      "sourceCount": 1,
+      "heatScore": 2,
+      "id": "san-damian-venice",
+      "addedDate": "2026-12-26"
     }
   ]
 }

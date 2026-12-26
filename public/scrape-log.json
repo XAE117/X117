@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-20T15:01:21.751Z",
+  "timestamp": "2026-12-26T05:00:38.109Z",
   "mode": "full",
   "sourcesAttempted": 5,
   "sourcesSucceeded": 5,
@@ -14,7 +14,7 @@
       "name": "Infatuation Hit List",
       "group": "hot",
       "status": "ok",
-      "count": 23
+      "count": 22
     },
     {
       "name": "Eater Essential 38",
@@ -35,13 +35,15 @@
       "count": 15
     }
   ],
-  "recordsScraped": 150,
-  "totalRestaurants": 234,
-  "added": [],
+  "recordsScraped": 149,
+  "totalRestaurants": 235,
+  "added": [
+    "San Damian"
+  ],
   "removed": [],
   "tiers": {
     "street": 6,
-    "feast": 171,
+    "feast": 172,
     "whale": 14,
     "tacos": null,
     "pizza": null
