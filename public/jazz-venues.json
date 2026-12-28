@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-27T16:48:48.599Z",
+  "lastUpdated": "2026-12-28T20:38:42.458Z",
   "source": "bluenotejazz.com + lajazz.com + minaretrecords.com + venue sites",
   "venues": [
     {
@@ -12,15 +12,6 @@
       "tier": "dedicated",
       "region": "LA",
       "shows": [
-        {
-          "id": "blue-note-la-2026-12-27-cory-henry-presents-the-gospel",
-          "artist": "Cory Henry Presents: The Gospel Brunch Experience",
-          "date": "2026-12-27",
-          "time": "7:00 PM",
-          "notes": "",
-          "link": "https://www.bluenotejazz.com/la/tm-event/cory-henry-presents-the-gospel-brunch-experience-8/",
-          "hot": true
-        },
         {
           "id": "blue-note-la-2026-12-28-yasiin-bey-beyondoom-bey-rhyme",
           "artist": "yasiin bey: BeyOnDoom (bey rhymes, MF DOOM beats)",
@@ -69,15 +60,6 @@
       "tier": "dedicated",
       "region": "LA",
       "shows": [
-        {
-          "id": "catalina-jazz-2026-12-27-jazz-blues-unleashed-presents-",
-          "artist": "Jazz & Blues Unleashed Presents: The All-Star Trio feat. Guitarist Daryl Darden",
-          "date": "2026-12-27",
-          "time": "7:30 PM",
-          "notes": "",
-          "link": "https://catalinajazzclub.com/tm-event/jazz-blues-unleashed-presents-the-all-star-trio-feat-guitarist-daryl-darden/",
-          "hot": false
-        },
         {
           "id": "catalina-jazz-2026-12-30-poncho-sanchez-new-year-s-eve-",
           "artist": "Poncho Sanchez ( New Year's Eve Kickoff )",
@@ -239,6 +221,45 @@
           "notes": "",
           "link": "https://catalinajazzclub.com/tm-event/pete-escovedo-and-family/",
           "hot": false
+        },
+        {
+          "id": "catalina-jazz-2027-01-23-pete-escovedo-and-family",
+          "artist": "Pete Escovedo and Family",
+          "date": "2027-01-23",
+          "time": "8:30 PM",
+          "notes": "",
+          "link": "https://catalinajazzclub.com/tm-event/pete-escovedo-and-family-2/",
+          "hot": false
+        }
+      ]
+    },
+    {
+      "id": "sam-first",
+      "name": "Sam First",
+      "shortName": "Sam First",
+      "neighborhood": "Westchester",
+      "url": "https://www.samfirstbar.com/",
+      "color": "#2E86C1",
+      "tier": "dedicated",
+      "region": "LA",
+      "shows": [
+        {
+          "id": "sam-first-2026-12-28-devin-daniels-tuesday-happenin",
+          "artist": "Devin Daniels Tuesday Happenings Jam Session",
+          "date": "2026-12-28",
+          "time": "7:30 PM",
+          "notes": "",
+          "link": "https://www.lajazz.com/",
+          "hot": true
+        },
+        {
+          "id": "sam-first-2026-12-28-joshua-wellington-wong",
+          "artist": "Joshua Wellington Wong",
+          "date": "2026-12-28",
+          "time": "7:30 PM",
+          "notes": "",
+          "link": "https://www.lajazz.com/",
+          "hot": false
         }
       ]
     },
@@ -253,18 +274,27 @@
       "region": "LA",
       "shows": [
         {
-          "id": "vibrato-2026-12-27-greg-adams-and-east-bay-soul",
-          "artist": "Greg Adams and East Bay Soul",
-          "date": "2026-12-27",
-          "time": "5:30 PM",
+          "id": "vibrato-2026-12-28-the-summit",
+          "artist": "The Summit",
+          "date": "2026-12-28",
+          "time": "5:00 PM",
           "notes": "",
-          "link": "https://www.vibratogrilljazz.com/music/4wzzec3z6s6gc7shcedxlztckdtffn",
+          "link": "https://www.lajazz.com/",
           "hot": false
         },
         {
-          "id": "vibrato-2026-12-27-greg-adams-east-bay-soul",
-          "artist": "Greg Adams & East Bay Soul",
-          "date": "2026-12-27",
+          "id": "vibrato-2026-12-28-billy-valentine",
+          "artist": "Billy Valentine",
+          "date": "2026-12-28",
+          "time": "7:00 PM",
+          "notes": "",
+          "link": "https://www.lajazz.com/",
+          "hot": false
+        },
+        {
+          "id": "vibrato-2026-12-28-paris-chansons",
+          "artist": "Paris Chansons",
+          "date": "2026-12-28",
           "time": "7:30 PM",
           "notes": "",
           "link": "https://www.lajazz.com/",
@@ -316,8 +346,8 @@
           "hot": false
         },
         {
-          "id": "vibrato-2027-01-02-the-tony-guerrero-quintet-feat",
-          "artist": "The Tony Guerrero Quintet featuring Lia Booth",
+          "id": "vibrato-2027-01-02-tony-guerrero-friends-featurin",
+          "artist": "Tony Guerrero & Friends featuring Lia Booth",
           "date": "2027-01-02",
           "time": "5:00 PM",
           "notes": "",
@@ -469,8 +499,8 @@
           "hot": false
         },
         {
-          "id": "vibrato-2027-01-22-kleber-jorge",
-          "artist": "Kleber Jorge",
+          "id": "vibrato-2027-01-22-kleber-jorge-gracinha-leporace",
+          "artist": "Kleber Jorge & Gracinha Leporace: Brazilian Jazz",
           "date": "2027-01-22",
           "time": "6:00 PM",
           "notes": "",
@@ -562,10 +592,10 @@
       "region": "LA",
       "shows": [
         {
-          "id": "world-stage-2026-12-27-eric-reed-workshop-reed-s-cree",
-          "artist": "Eric Reed Workshop Reed's Creeds",
-          "date": "2026-12-27",
-          "time": "1:30 PM",
+          "id": "world-stage-2026-12-28-billy-higgins-instrumental-jam",
+          "artist": "Billy Higgins Instrumental Jam Session",
+          "date": "2026-12-28",
+          "time": "8:00 PM",
           "notes": "",
           "link": "https://www.lajazz.com/",
           "hot": false
@@ -868,6 +898,15 @@
           "time": "7:30 PM",
           "notes": "",
           "link": "https://www.lodgeroomhlp.com/shows/piaptk-records-celebrating-20-years-of-doin-it-the-hard-way-night-2/",
+          "hot": true
+        },
+        {
+          "id": "lodge-room-2027-02-15-sun-ra-arkestra",
+          "artist": "Sun Ra Arkestra",
+          "date": "2027-02-15",
+          "time": "8:00 PM",
+          "notes": "",
+          "link": "https://www.lodgeroomhlp.com/shows/sun-ra-arkestra-2/",
           "hot": true
         },
         {
@@ -1306,9 +1345,9 @@
       "region": "LA",
       "shows": [
         {
-          "id": "the-high-low-2026-12-27-chord-four",
+          "id": "the-high-low-2026-12-28-chord-four",
           "artist": "Chord Four",
-          "date": "2026-12-27",
+          "date": "2026-12-28",
           "time": "8:00 PM",
           "notes": "",
           "link": "https://www.lajazz.com/",
@@ -1327,18 +1366,9 @@
       "region": "LA",
       "shows": [
         {
-          "id": "lighthouse-cafe-2026-12-27-ben-sachs",
-          "artist": "Ben Sachs",
-          "date": "2026-12-27",
-          "time": "10:00 AM",
-          "notes": "",
-          "link": "https://www.lajazz.com/",
-          "hot": false
-        },
-        {
-          "id": "lighthouse-cafe-2026-12-27-lighthouse",
+          "id": "lighthouse-cafe-2026-12-28-lighthouse",
           "artist": "Lighthouse",
-          "date": "2026-12-27",
+          "date": "2026-12-28",
           "time": "8:00 PM",
           "notes": "",
           "link": "https://www.lajazz.com/",
@@ -1356,15 +1386,6 @@
       "tier": "dedicated",
       "region": "OC",
       "shows": [
-        {
-          "id": "campus-jax-2026-12-27-laurel-canyon-dreamin-",
-          "artist": "Laurel Canyon Dreamin'",
-          "date": "2026-12-27",
-          "time": "6:30 PM",
-          "notes": "",
-          "link": "https://www.campusjax.com/events/event/1148",
-          "hot": false
-        },
         {
           "id": "campus-jax-2026-12-29-mike-staggs-the-soul",
           "artist": "Mike Staggs & The Soul",
