@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-02T05:17:11.395Z",
+  "lastUpdated": "2027-01-02T16:46:13.112Z",
   "source": "revivalhouses.com + theater websites + AMC API",
   "theaters": [
     {
@@ -10,33 +10,6 @@
       "url": "https://thenewbev.com/schedule/",
       "color": "#D98A87",
       "screenings": [
-        {
-          "id": "new-beverly-death-proof-2027-01-01-11-59-pm",
-          "title": "Death Proof",
-          "date": "2027-01-01",
-          "time": "11:59 pm",
-          "format": "35mm",
-          "notes": "In 35mm.",
-          "link": "https://ticketing.uswest.veezi.com/purchase/5200?siteToken=fmtswb0qqbym3de6c4bbsqj89m"
-        },
-        {
-          "id": "new-beverly-blade-runner-the-final-cut-2027-01-01-2-00-pm",
-          "title": "Blade Runner: The Final Cut",
-          "date": "2027-01-01",
-          "time": "2:00 pm",
-          "format": "35mm",
-          "notes": "In 35mm.",
-          "link": "https://ticketing.uswest.veezi.com/purchase/5199?siteToken=fmtswb0qqbym3de6c4bbsqj89m"
-        },
-        {
-          "id": "new-beverly-the-further-mis-adventures-of-cliff-booth-2027-01-01-7-00-pm",
-          "title": "The Further Mis-Adventures of Cliff Booth",
-          "date": "2027-01-01",
-          "time": "7:00 pm",
-          "format": "35mm",
-          "notes": "In 35mm.",
-          "link": "https://ticketing.uswest.veezi.com/purchase/5192?siteToken=fmtswb0qqbym3de6c4bbsqj89m"
-        },
         {
           "id": "new-beverly-demon-seed-2027-01-02-11-59-pm",
           "title": "Demon Seed",
@@ -87,9 +60,9 @@
           "title": "The Further Mis-Adventures of Cliff Booth",
           "date": "2027-01-04",
           "time": "7:30 pm",
-          "format": "digital",
-          "notes": "",
-          "link": "https://thenewbev.com/program/january-4-the-further-mis-adventures-of-cliff-booth/"
+          "format": "35mm",
+          "notes": "In 35mm.",
+          "link": "https://ticketing.uswest.veezi.com/purchase/5195?siteToken=fmtswb0qqbym3de6c4bbsqj89m"
         },
         {
           "id": "new-beverly-the-further-mis-adventures-of-cliff-booth-2027-01-05-7-30-pm",
@@ -246,33 +219,6 @@
       "color": "#B89AD4",
       "screenings": [
         {
-          "id": "vista-theatre-coffy-2027-01-01-11-59-pm",
-          "title": "Coffy",
-          "date": "2027-01-01",
-          "time": "11:59 pm",
-          "format": "digital",
-          "notes": "Showing in the main theater.",
-          "link": "https://ticketing.uswest.veezi.com/purchase/4493?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww"
-        },
-        {
-          "id": "vista-theatre-the-further-mis-adventures-of-cliff-booth-35mm-2027-01-01-3-00-pm",
-          "title": "The Further Mis-Adventures of Cliff Booth 35mm",
-          "date": "2027-01-01",
-          "time": "3:00 pm",
-          "format": "35mm",
-          "notes": "Showing in the main theater.",
-          "link": "https://ticketing.uswest.veezi.com/purchase/4521?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww"
-        },
-        {
-          "id": "vista-theatre-the-further-mis-adventures-of-cliff-booth-35mm-2027-01-01-7-30-pm",
-          "title": "The Further Mis-Adventures of Cliff Booth 35mm",
-          "date": "2027-01-01",
-          "time": "7:30 pm",
-          "format": "35mm",
-          "notes": "Showing in the main theater.",
-          "link": "https://ticketing.uswest.veezi.com/purchase/4524?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww"
-        },
-        {
           "id": "vista-theatre-the-flying-deuces-2027-01-02-10-00-am",
           "title": "The Flying Deuces",
           "date": "2027-01-02",
@@ -345,21 +291,21 @@
           "link": "https://ticketing.uswest.veezi.com/purchase/4526?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww"
         },
         {
-          "id": "vista-theatre-the-further-mis-adventures-of-cliff-booth-2027-01-04-3-00-pm",
-          "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+          "id": "vista-theatre-the-further-mis-adventures-of-cliff-booth-35mm-2027-01-04-3-00-pm",
+          "title": "The Further Mis-Adventures of Cliff Booth 35mm",
           "date": "2027-01-04",
           "time": "3:00 pm",
-          "format": "digital",
-          "notes": "",
+          "format": "35mm",
+          "notes": "Showing in the main theater.",
           "link": "https://ticketing.uswest.veezi.com/purchase/4560?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww"
         },
         {
-          "id": "vista-theatre-the-further-mis-adventures-of-cliff-booth-2027-01-04-7-30-pm",
-          "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+          "id": "vista-theatre-the-further-mis-adventures-of-cliff-booth-35mm-2027-01-04-7-30-pm",
+          "title": "The Further Mis-Adventures of Cliff Booth 35mm",
           "date": "2027-01-04",
           "time": "7:30 pm",
-          "format": "digital",
-          "notes": "",
+          "format": "35mm",
+          "notes": "Showing in the main theater.",
           "link": "https://ticketing.uswest.veezi.com/purchase/4563?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww"
         },
         {
@@ -920,6 +866,15 @@
           "format": "digital",
           "notes": "At the Ted Mann Theater. In person: Peter Bernstein.",
           "link": "https://www.academymuseum.org/programs/detail/the-magnificent-seven-01a19e0b-5ed6-d7a2-377a-0493d9f03125"
+        },
+        {
+          "id": "academy-museum-fiddler-on-the-roof-in-35mm-2027-01-04-7-00-pm",
+          "title": "Fiddler on the Roof in 35mm",
+          "date": "2027-01-04",
+          "time": "7:00 pm",
+          "format": "35mm",
+          "notes": "At the David Geffen Theater.",
+          "link": "https://www.academymuseum.org/programs/detail/fiddler-on-the-roof-01a19e0c-3088-577f-28a8-2d7ebe7f3b52"
         }
       ]
     },
@@ -931,42 +886,6 @@
       "url": "https://drafthouse.com/los-angeles",
       "color": "#D4C07A",
       "screenings": [
-        {
-          "id": "alamo-dtla-megalopolis-2027-01-01-12-00-pm",
-          "title": "Megalopolis",
-          "date": "2027-01-01",
-          "time": "12:00 pm",
-          "format": "digital",
-          "notes": "Part of the “Fantastic Fest Presents” series.",
-          "link": "https://drafthouse.com/los-angeles/event/special-event-megalopolis-new-years-day-celebration"
-        },
-        {
-          "id": "alamo-dtla-megalopolis-2027-01-01-3-45-pm",
-          "title": "Megalopolis",
-          "date": "2027-01-01",
-          "time": "3:45 pm",
-          "format": "digital",
-          "notes": "Part of the “Fantastic Fest Presents” series.",
-          "link": "https://drafthouse.com/los-angeles/event/special-event-megalopolis-new-years-day-celebration#js-showtimescomponent"
-        },
-        {
-          "id": "alamo-dtla-megalopolis-2027-01-01-7-30-pm",
-          "title": "Megalopolis",
-          "date": "2027-01-01",
-          "time": "7:30 pm",
-          "format": "digital",
-          "notes": "Part of the “Fantastic Fest Presents” series.",
-          "link": "https://drafthouse.com/los-angeles/event/special-event-megalopolis-new-years-day-celebration#js-showtimescomponent"
-        },
-        {
-          "id": "alamo-dtla-the-warriors-2027-01-01-9-45-pm",
-          "title": "The Warriors",
-          "date": "2027-01-01",
-          "time": "9:45 pm",
-          "format": "digital",
-          "notes": "",
-          "link": "https://drafthouse.com/los-angeles/show/the-warriors#js-showtimescomponent"
-        },
         {
           "id": "alamo-dtla-best-in-show-2027-01-02-1-35-pm",
           "title": "Best in Show",
@@ -1046,13 +965,58 @@
           "time": "6:45 pm",
           "format": "digital",
           "notes": "",
-          "link": "https://drafthouse.com/los-angeles/show/perfect-blue"
+          "link": "https://drafthouse.com/los-angeles/show/perfect-blue#js-showtimescomponent"
         },
         {
           "id": "alamo-dtla-invasion-of-the-body-snatchers-1978-2027-01-03-9-25-pm",
           "title": "Invasion of the Body Snatchers (1978)",
           "date": "2027-01-03",
           "time": "9:25 pm",
+          "format": "digital",
+          "notes": "Part of the “Guest Selects” series.",
+          "link": "https://drafthouse.com/los-angeles/event/guest-selects-invasion-of-the-body-snatchers-1978#js-showtimescomponent"
+        },
+        {
+          "id": "alamo-dtla-perfect-blue-subtitled-2027-01-04-1-40-pm",
+          "title": "Perfect Blue (Subtitled)",
+          "date": "2027-01-04",
+          "time": "1:40 pm",
+          "format": "digital",
+          "notes": "",
+          "link": "https://drafthouse.com/los-angeles/show/perfect-blue#js-showtimescomponent"
+        },
+        {
+          "id": "alamo-dtla-best-in-show-2027-01-04-4-15-pm",
+          "title": "Best in Show",
+          "date": "2027-01-04",
+          "time": "4:15 pm",
+          "format": "digital",
+          "notes": "",
+          "link": "https://drafthouse.com/los-angeles/show/best-in-show#js-showtimescomponent"
+        },
+        {
+          "id": "alamo-dtla-artificial-2027-01-04-5-30-pm",
+          "title": "Artificial",
+          "date": "2027-01-04",
+          "time": "5:30 pm",
+          "format": "digital",
+          "notes": "",
+          "link": "https://drafthouse.com/los-angeles/event/livestream-q-a-artificial"
+        },
+        {
+          "id": "alamo-dtla-the-warriors-2027-01-04-7-00-pm",
+          "title": "The Warriors",
+          "date": "2027-01-04",
+          "time": "7:00 pm",
+          "format": "digital",
+          "notes": "",
+          "link": "https://drafthouse.com/los-angeles/show/the-warriors#js-showtimescomponent"
+        },
+        {
+          "id": "alamo-dtla-invasion-of-the-body-snatchers-1978-2027-01-04-9-45-pm",
+          "title": "Invasion of the Body Snatchers (1978)",
+          "date": "2027-01-04",
+          "time": "9:45 pm",
           "format": "digital",
           "notes": "Part of the “Guest Selects” series.",
           "link": "https://drafthouse.com/los-angeles/event/guest-selects-invasion-of-the-body-snatchers-1978#js-showtimescomponent"
@@ -1067,24 +1031,6 @@
       "url": "https://www.americancinematheque.com/now-showing/",
       "color": "#D9A878",
       "screenings": [
-        {
-          "id": "egyptian-moonstruck-2027-01-01-2-00-pm",
-          "title": "Moonstruck",
-          "date": "2027-01-01",
-          "time": "2:00 pm",
-          "format": "digital",
-          "notes": "40th anniversary.",
-          "link": "https://www.americancinematheque.com/now-showing/moonstruck-01-01-2027/"
-        },
-        {
-          "id": "egyptian-sorcerer-2027-01-01-7-00-pm",
-          "title": "Sorcerer",
-          "date": "2027-01-01",
-          "time": "7:00 pm",
-          "format": "digital",
-          "notes": "50th anniversary.",
-          "link": "https://www.americancinematheque.com/now-showing/sorcerer-01-01-2027/"
-        },
         {
           "id": "egyptian-the-insider-2027-01-02-10-00-am",
           "title": "The Insider",
@@ -1129,6 +1075,42 @@
           "format": "digital",
           "notes": "60th anniversary of THE YOUNG GIRLS OF ROCHEFORT. Part of the “Title Design By: JEAN FOUCHET” series.",
           "link": "https://www.americancinematheque.com/now-showing/the-umbrellas-of-cherbourg-the-young-girls-of-rochefort-01-03-2027/"
+        },
+        {
+          "id": "egyptian-la-bola-negra-2027-01-04-12-00-pm",
+          "title": "La Bola Negra",
+          "date": "2027-01-04",
+          "time": "12:00 pm",
+          "format": "digital",
+          "notes": "",
+          "link": "https://tickets.egyptiantheatre.com/order/showtimes/1001-2820/seats"
+        },
+        {
+          "id": "egyptian-ray-gunn-2027-01-04-3-30-pm",
+          "title": "Ray Gunn",
+          "date": "2027-01-04",
+          "time": "3:30 pm",
+          "format": "digital",
+          "notes": "",
+          "link": "https://tickets.egyptiantheatre.com/order/showtimes/1001-2821/seats"
+        },
+        {
+          "id": "egyptian-the-maltese-falcon-2027-01-04-7-00-pm",
+          "title": "The Maltese Falcon",
+          "date": "2027-01-04",
+          "time": "7:00 pm",
+          "format": "35mm",
+          "notes": "+ShortFilm and 35mm screening.",
+          "link": "https://tickets.egyptiantheatre.com/order/showtimes/1001-2747/seats"
+        },
+        {
+          "id": "egyptian-the-big-sleep-1946-2027-01-04-9-45-pm",
+          "title": "The Big Sleep (1946)",
+          "date": "2027-01-04",
+          "time": "9:45 pm",
+          "format": "35mm",
+          "notes": "+ShortFilm and 35mm screening.",
+          "link": "https://tickets.egyptiantheatre.com/order/showtimes/1001-2748/seats"
         }
       ]
     },
@@ -1140,24 +1122,6 @@
       "url": "https://www.americancinematheque.com/now-showing/",
       "color": "#7ABFC0",
       "screenings": [
-        {
-          "id": "aero-horse-feathers-a-night-in-casablanca-2027-01-01-2-00-pm",
-          "title": "Horse Feathers / A Night in Casablanca",
-          "date": "2027-01-01",
-          "time": "2:00 pm",
-          "format": "digital",
-          "notes": "Introduction by Groucho Marx’s grandson, Andy Marx. 22nd Annual Marx Bros. New Year’s Day Event! 95th anniversary of HORSE FEATHERS.",
-          "link": "https://www.americancinematheque.com/now-showing/horse-feathers-a-day-at-the-races-01-01-2027/"
-        },
-        {
-          "id": "aero-phantom-thread-in-70mm-2027-01-01-7-30-pm",
-          "title": "Phantom Thread in 70mm",
-          "date": "2027-01-01",
-          "time": "7:30 pm",
-          "format": "70mm",
-          "notes": "Part of the “Day and Date” and “American Cinematheque Holidays 2026” series.",
-          "link": "https://www.americancinematheque.com/now-showing/phantom-thread-in-70mm-01-01-2027/"
-        },
         {
           "id": "aero-2001-a-space-odyssey-in-70mm-2027-01-02-7-00-pm",
           "title": "2001: A Space Odyssey in 70mm",
@@ -1184,6 +1148,15 @@
           "format": "digital",
           "notes": "Part of the “Caleb Deschanel: An American Cinematheque Retrospective” series.",
           "link": "https://www.americancinematheque.com/now-showing/the-right-stuff-01-03-2027/"
+        },
+        {
+          "id": "aero-minotaur-loveless-2027-01-04-7-30-pm",
+          "title": "Minotaur / Loveless",
+          "date": "2027-01-04",
+          "time": "7:30 pm",
+          "format": "digital",
+          "notes": "Q&A with filmmaker Andrey Zvyagintsev, co-screewriter Simon Lyashenko and production designers Andrey Ponkratov and Masha Slavina. 10th anniversary of LOVELESS. Special thanks to Unifrance for their support of MINOTAUR and filmmaker Andrey Zvyagintsev. Part of the “Andrey Zvyagintsev: An American Cinematheque Retrospective” series.",
+          "link": "https://www.americancinematheque.com/now-showing/minotaur-loveless-01-04-2027/"
         }
       ]
     },
@@ -1318,7 +1291,7 @@
           "date": "2027-01-04",
           "time": "7:30 pm",
           "format": "digital",
-          "notes": "",
+          "notes": "Showing in the MUBI Microcinema.",
           "link": "https://vidiotsfoundation.org/purchase/5094591/"
         },
         {
@@ -1827,24 +1800,6 @@
       "color": "#8EBF8E",
       "screenings": [
         {
-          "id": "brain-dead-best-in-show-2027-01-01-6-30-pm",
-          "title": "Best in Show",
-          "date": "2027-01-01",
-          "time": "6:30 pm",
-          "format": "digital",
-          "notes": "",
-          "link": "https://studios.wearebraindead.com/purchase/1500004/"
-        },
-        {
-          "id": "brain-dead-rumble-fish-2027-01-01-9-00-pm",
-          "title": "Rumble Fish",
-          "date": "2027-01-01",
-          "time": "9:00 pm",
-          "format": "digital",
-          "notes": "",
-          "link": "https://studios.wearebraindead.com/purchase/1515588/"
-        },
-        {
           "id": "brain-dead-the-spongebob-squarepants-movie-2027-01-02-1-30-pm",
           "title": "The SpongeBob SquarePants Movie",
           "date": "2027-01-02",
@@ -1906,15 +1861,6 @@
           "format": "digital",
           "notes": "",
           "link": "https://studios.wearebraindead.com/purchase/1518546/"
-        },
-        {
-          "id": "brain-dead-will-duncan-strikes-out-special-screening-2027-01-04-7-00-pm",
-          "title": "Will Duncan Strikes Out Special Screening",
-          "date": "2027-01-04",
-          "time": "7:00 pm",
-          "format": "digital",
-          "notes": "",
-          "link": "https://dice.fm/partner/tickets/event/oke58r-will-duncan-strikes-out-special-screening-4th-jan-brain-dead-studios-los-angeles-tickets?dice_id=11329612&dice_channel=web&dice_tags=organic&dice_campaign=DICE&dice_feature=mio_marketing&_branch_match_id=1256662425127165609&utm_source=web&utm_campaign=DICE&utm_medium=mio_marketing&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1S9LNTUxSbZMMU8xTrOvK0pNSy0qysxLj08qyi8vTi2ydc4oys9NBQDXFW8nOwAAAA%3D%3D&lng=en-US"
         },
         {
           "id": "brain-dead-o-v-a-night-vol-v-2027-01-07-8-00-pm",
@@ -2387,51 +2333,6 @@
       "color": "#C8A8D9",
       "screenings": [
         {
-          "id": "laemmle-noho-naza-2027-01-01-1-00-pm",
-          "title": "Naza",
-          "date": "2027-01-01",
-          "time": "1:00 pm",
-          "format": "digital",
-          "notes": "",
-          "link": "https://tickets.laemmle.com/ticketing/41820/147463?fm=30573"
-        },
-        {
-          "id": "laemmle-noho-musk-2027-01-01-3-00-pm",
-          "title": "Musk",
-          "date": "2027-01-01",
-          "time": "3:00 pm",
-          "format": "digital",
-          "notes": "",
-          "link": "https://tickets.laemmle.com/ticketing/41820/147464?fm=30582"
-        },
-        {
-          "id": "laemmle-noho-14th-2027-01-01-4-20-pm",
-          "title": "14th",
-          "date": "2027-01-01",
-          "time": "4:20 pm",
-          "format": "digital",
-          "notes": "",
-          "link": "https://tickets.laemmle.com/ticketing/41820/147472?fm=30444"
-        },
-        {
-          "id": "laemmle-noho-you-can-see-everything-2027-01-01-6-30-pm",
-          "title": "You Can See Everything",
-          "date": "2027-01-01",
-          "time": "6:30 pm",
-          "format": "digital",
-          "notes": "",
-          "link": "https://tickets.laemmle.com/ticketing/41820/147459?fm=30694"
-        },
-        {
-          "id": "laemmle-noho-la-bola-negra-2027-01-01-7-20-pm",
-          "title": "La Bola Negra",
-          "date": "2027-01-01",
-          "time": "7:20 pm",
-          "format": "digital",
-          "notes": "",
-          "link": "https://tickets.laemmle.com/ticketing/41820/147471?fm=30448"
-        },
-        {
           "id": "laemmle-noho-naza-2027-01-02-1-00-pm",
           "title": "Naza",
           "date": "2027-01-02",
@@ -2538,6 +2439,60 @@
           "format": "digital",
           "notes": "",
           "link": "https://tickets.laemmle.com/ticketing/41820/147520?fm=30448"
+        },
+        {
+          "id": "laemmle-noho-naza-2027-01-04-1-00-pm",
+          "title": "Naza",
+          "date": "2027-01-04",
+          "time": "1:00 pm",
+          "format": "digital",
+          "notes": "",
+          "link": "https://tickets.laemmle.com/ticketing/41820/147540?fm=30573"
+        },
+        {
+          "id": "laemmle-noho-possible-love-2027-01-04-1-00-pm",
+          "title": "Possible Love",
+          "date": "2027-01-04",
+          "time": "1:00 pm",
+          "format": "digital",
+          "notes": "",
+          "link": "https://tickets.laemmle.com/ticketing/41820/147613?fm=30451"
+        },
+        {
+          "id": "laemmle-noho-musk-2027-01-04-3-00-pm",
+          "title": "Musk",
+          "date": "2027-01-04",
+          "time": "3:00 pm",
+          "format": "digital",
+          "notes": "",
+          "link": "https://tickets.laemmle.com/ticketing/41820/147541?fm=30582"
+        },
+        {
+          "id": "laemmle-noho-14th-2027-01-04-4-20-pm",
+          "title": "14th",
+          "date": "2027-01-04",
+          "time": "4:20 pm",
+          "format": "digital",
+          "notes": "",
+          "link": "https://tickets.laemmle.com/ticketing/41820/147549?fm=30444"
+        },
+        {
+          "id": "laemmle-noho-you-can-see-everything-2027-01-04-6-30-pm",
+          "title": "You Can See Everything",
+          "date": "2027-01-04",
+          "time": "6:30 pm",
+          "format": "digital",
+          "notes": "",
+          "link": "https://tickets.laemmle.com/ticketing/41820/147536?fm=30694"
+        },
+        {
+          "id": "laemmle-noho-la-bola-negra-2027-01-04-7-20-pm",
+          "title": "La Bola Negra",
+          "date": "2027-01-04",
+          "time": "7:20 pm",
+          "format": "digital",
+          "notes": "",
+          "link": "https://tickets.laemmle.com/ticketing/41820/147548?fm=30448"
         }
       ]
     },
@@ -2549,42 +2504,6 @@
       "url": "https://www.vintagecinemas.com/losfeliz",
       "color": "#CCA8C8",
       "screenings": [
-        {
-          "id": "los-feliz-3-stranger-than-paradise-2027-01-01-1-00-pm",
-          "title": "Stranger Than Paradise",
-          "date": "2027-01-01",
-          "time": "1:00 pm",
-          "format": "digital",
-          "notes": "Get your ticket for just $8.01 at the box office! Part of the “Film by the Foot” series.",
-          "link": "https://www.americancinematheque.com/now-showing/stranger-than-paradise-01-01-2027/"
-        },
-        {
-          "id": "los-feliz-3-the-hudsucker-proxy-2027-01-01-10-00-pm",
-          "title": "The Hudsucker Proxy",
-          "date": "2027-01-01",
-          "time": "10:00 pm",
-          "format": "digital",
-          "notes": "Part of the “Day and Date” series.",
-          "link": "https://www.americancinematheque.com/now-showing/the-hudsucker-proxy-01-01-2027/"
-        },
-        {
-          "id": "los-feliz-3-bridget-jones-s-diary-2027-01-01-4-00-pm",
-          "title": "Bridget Jones’s Diary",
-          "date": "2027-01-01",
-          "time": "4:00 pm",
-          "format": "digital",
-          "notes": "Part of the “Day and Date” series.",
-          "link": "https://www.americancinematheque.com/now-showing/bridget-joness-diary-01-01-2027/"
-        },
-        {
-          "id": "los-feliz-3-rent-2027-01-01-7-00-pm",
-          "title": "Rent",
-          "date": "2027-01-01",
-          "time": "7:00 pm",
-          "format": "digital",
-          "notes": "Part of the “Day and Date” and “American Cinematheque Holidays 2026” series.",
-          "link": "https://www.americancinematheque.com/now-showing/rent-01-01-2027/"
-        },
         {
           "id": "los-feliz-3-fat-city-2027-01-02-1-00-pm",
           "title": "Fat City",
@@ -2656,6 +2575,24 @@
           "format": "digital",
           "notes": "Q&A with filmmaker Andrey Zvyagintsev. 20th anniversary. Special thanks to Unifrance for their support of MINOTAUR and filmmaker Andrey Zvyagintsev. Part of the “Andrey Zvyagintsev: An American Cinematheque Retrospective” series.",
           "link": "https://www.americancinematheque.com/now-showing/the-banishment-01-03-2027/"
+        },
+        {
+          "id": "los-feliz-3-the-mist-2027-01-04-10-00-pm",
+          "title": "The Mist",
+          "date": "2027-01-04",
+          "time": "10:00 pm",
+          "format": "digital",
+          "notes": "Part of the “You Can’t See Everything” series.",
+          "link": "https://www.americancinematheque.com/now-showing/the-mist-01-04-2027/"
+        },
+        {
+          "id": "los-feliz-3-cinematic-void-presents-cold-eyes-of-fear-2027-01-04-7-00-pm",
+          "title": "Cinematic Void Presents Cold Eyes of Fear",
+          "date": "2027-01-04",
+          "time": "7:00 pm",
+          "format": "digital",
+          "notes": "Rare IB TECH print courtesy of Brian Darwas. 55th anniversary. Part of the “Cinematic Void” series.",
+          "link": "https://www.americancinematheque.com/now-showing/cinematic-void-presents-cold-eyes-of-fear-01-04-2027/"
         }
       ]
     },
@@ -2759,105 +2696,6 @@
       "url": "https://lumieremusichall.com",
       "color": "#D4C890",
       "screenings": [
-        {
-          "id": "lumiere-cinema-the-friend-s-house-is-here-2027-01-01-2-00-pm",
-          "title": "The Friend’s House Is Here",
-          "date": "2027-01-01",
-          "time": "2:00 pm",
-          "format": "digital",
-          "notes": "",
-          "link": "https://lumieretickets.com/purchase?showId=75151"
-        },
-        {
-          "id": "lumiere-cinema-naza-2027-01-01-2-05-pm",
-          "title": "Naza",
-          "date": "2027-01-01",
-          "time": "2:05 pm",
-          "format": "digital",
-          "notes": "",
-          "link": "https://lumieretickets.com/purchase?showId=75148"
-        },
-        {
-          "id": "lumiere-cinema-you-can-see-everything-2027-01-01-2-10-pm",
-          "title": "You Can See Everything",
-          "date": "2027-01-01",
-          "time": "2:10 pm",
-          "format": "digital",
-          "notes": "",
-          "link": "https://lumieretickets.com/purchase?showId=75152"
-        },
-        {
-          "id": "lumiere-cinema-mouse-2027-01-01-4-00-pm",
-          "title": "Mouse",
-          "date": "2027-01-01",
-          "time": "4:00 pm",
-          "format": "digital",
-          "notes": "",
-          "link": "https://lumieretickets.com/purchase?showId=75147"
-        },
-        {
-          "id": "lumiere-cinema-once-upon-a-time-in-harlem-2027-01-01-4-15-pm",
-          "title": "Once Upon a Time in Harlem",
-          "date": "2027-01-01",
-          "time": "4:15 pm",
-          "format": "digital",
-          "notes": "",
-          "link": "https://lumieretickets.com/purchase?showId=75150"
-        },
-        {
-          "id": "lumiere-cinema-josephine-2027-01-01-5-40-pm",
-          "title": "Josephine",
-          "date": "2027-01-01",
-          "time": "5:40 pm",
-          "format": "digital",
-          "notes": "",
-          "link": "https://lumieretickets.com/purchase?showId=75145"
-        },
-        {
-          "id": "lumiere-cinema-paper-tiger-2027-01-01-6-30-pm",
-          "title": "Paper Tiger",
-          "date": "2027-01-01",
-          "time": "6:30 pm",
-          "format": "digital",
-          "notes": "",
-          "link": "https://lumieretickets.com/purchase?showId=75146"
-        },
-        {
-          "id": "lumiere-cinema-fatherland-2027-01-01-6-35-pm",
-          "title": "Fatherland",
-          "date": "2027-01-01",
-          "time": "6:35 pm",
-          "format": "digital",
-          "notes": "",
-          "link": "https://lumieretickets.com/purchase?showId=75144"
-        },
-        {
-          "id": "lumiere-cinema-minotaur-2027-01-01-8-20-pm",
-          "title": "Minotaur",
-          "date": "2027-01-01",
-          "time": "8:20 pm",
-          "format": "digital",
-          "notes": "",
-          "link": "https://lumieretickets.com/purchase?showId=75133"
-        },
-        {
-          "id": "lumiere-cinema-club-kid-2027-01-01-8-40-pm",
-          "title": "Club Kid",
-          "date": "2027-01-01",
-          "time": "8:40 pm",
-          "format": "digital",
-          "notes": "",
-          "link": "https://lumieretickets.com/purchase?showId=75131"
-        },
-        {
-          "id": "lumiere-cinema-chronovisor-2027-01-01-9-00-pm",
-          "title": "Chronovisor",
-          "date": "2027-01-01",
-          "time": "9:00 pm",
-          "format": "digital",
-          "notes": "",
-          "link": "https://lumieretickets.com/purchase?showId=75132"
-        },
         {
           "id": "lumiere-cinema-the-friend-s-house-is-here-2027-01-02-12-00-pm",
           "title": "The Friend’s House Is Here",
@@ -3091,6 +2929,105 @@
           "format": "digital",
           "notes": "",
           "link": "https://lumieretickets.com/purchase?showId=75183"
+        },
+        {
+          "id": "lumiere-cinema-fatherland-2027-01-04-1-00-pm",
+          "title": "Fatherland",
+          "date": "2027-01-04",
+          "time": "1:00 pm",
+          "format": "digital",
+          "notes": "",
+          "link": "https://lumieretickets.com/purchase?showId=75202"
+        },
+        {
+          "id": "lumiere-cinema-naza-2027-01-04-1-05-pm",
+          "title": "Naza",
+          "date": "2027-01-04",
+          "time": "1:05 pm",
+          "format": "digital",
+          "notes": "",
+          "link": "https://lumieretickets.com/purchase?showId=75201"
+        },
+        {
+          "id": "lumiere-cinema-the-friend-s-house-is-here-2027-01-04-1-10-pm",
+          "title": "The Friend’s House Is Here",
+          "date": "2027-01-04",
+          "time": "1:10 pm",
+          "format": "digital",
+          "notes": "",
+          "link": "https://lumieretickets.com/purchase?showId=75203"
+        },
+        {
+          "id": "lumiere-cinema-fjord-2027-01-04-3-00-pm",
+          "title": "Fjord",
+          "date": "2027-01-04",
+          "time": "3:00 pm",
+          "format": "digital",
+          "notes": "",
+          "link": "https://lumieretickets.com/purchase?showId=75198"
+        },
+        {
+          "id": "lumiere-cinema-minotaur-2027-01-04-3-00-pm",
+          "title": "Minotaur",
+          "date": "2027-01-04",
+          "time": "3:00 pm",
+          "format": "digital",
+          "notes": "",
+          "link": "https://lumieretickets.com/purchase?showId=75199"
+        },
+        {
+          "id": "lumiere-cinema-you-can-see-everything-2027-01-04-3-25-pm",
+          "title": "You Can See Everything",
+          "date": "2027-01-04",
+          "time": "3:25 pm",
+          "format": "digital",
+          "notes": "",
+          "link": "https://lumieretickets.com/purchase?showId=75200"
+        },
+        {
+          "id": "lumiere-cinema-club-kid-2027-01-04-6-00-pm",
+          "title": "Club Kid",
+          "date": "2027-01-04",
+          "time": "6:00 pm",
+          "format": "digital",
+          "notes": "",
+          "link": "https://lumieretickets.com/purchase?showId=75192"
+        },
+        {
+          "id": "lumiere-cinema-josephine-2027-01-04-6-00-pm",
+          "title": "Josephine",
+          "date": "2027-01-04",
+          "time": "6:00 pm",
+          "format": "digital",
+          "notes": "",
+          "link": "https://lumieretickets.com/purchase?showId=75197"
+        },
+        {
+          "id": "lumiere-cinema-black-dynamite-2027-01-04-7-30-pm",
+          "title": "Black Dynamite",
+          "date": "2027-01-04",
+          "time": "7:30 pm",
+          "format": "digital",
+          "notes": "",
+          "link": "https://lumieretickets.com/purchase?showId=74966"
+        },
+        {
+          "id": "lumiere-cinema-chronovisor-2027-01-04-8-40-pm",
+          "title": "Chronovisor",
+          "date": "2027-01-04",
+          "time": "8:40 pm",
+          "format": "digital",
+          "notes": "",
+          "link": "https://lumieretickets.com/purchase?showId=75195"
+        },
+        {
+          "id": "lumiere-cinema-once-upon-a-time-in-harlem-2027-01-04-8-40-pm",
+          "title": "Once Upon a Time in Harlem",
+          "date": "2027-01-04",
+          "time": "8:40 pm",
+          "format": "digital",
+          "notes": "",
+          "link": "https://lumieretickets.com/purchase?showId=75196"
         }
       ]
     },
@@ -3102,15 +3039,6 @@
       "url": "https://www.laemmle.com",
       "color": "#A8C0D4",
       "screenings": [
-        {
-          "id": "laemmle-town-center-fjord-2027-01-01-1-00-pm",
-          "title": "Fjord",
-          "date": "2027-01-01",
-          "time": "1:00 pm",
-          "format": "digital",
-          "notes": "",
-          "link": "https://tickets.laemmle.com/ticketing/86/79810?fm=30583"
-        },
         {
           "id": "laemmle-town-center-fjord-2027-01-02-1-00-pm",
           "title": "Fjord",
@@ -3128,6 +3056,15 @@
           "format": "digital",
           "notes": "",
           "link": "https://tickets.laemmle.com/ticketing/86/79840?fm=30583"
+        },
+        {
+          "id": "laemmle-town-center-fjord-2027-01-04-1-00-pm",
+          "title": "Fjord",
+          "date": "2027-01-04",
+          "time": "1:00 pm",
+          "format": "digital",
+          "notes": "",
+          "link": "https://tickets.laemmle.com/ticketing/86/79855?fm=30583"
         }
       ]
     },
@@ -3139,33 +3076,6 @@
       "url": "https://www.thearttheatre.com",
       "color": "#90C4A8",
       "screenings": [
-        {
-          "id": "art-theatre-the-debut-2027-01-01-1-45-pm",
-          "title": "The Debut",
-          "date": "2027-01-01",
-          "time": "1:45 pm",
-          "format": "digital",
-          "notes": "",
-          "link": "https://arttheatrelongbeach.org/purchase/141967/"
-        },
-        {
-          "id": "art-theatre-the-debut-2027-01-01-4-30-pm",
-          "title": "The Debut",
-          "date": "2027-01-01",
-          "time": "4:30 pm",
-          "format": "digital",
-          "notes": "",
-          "link": "https://arttheatrelongbeach.org/purchase/141968/"
-        },
-        {
-          "id": "art-theatre-the-debut-2027-01-01-7-15-pm",
-          "title": "The Debut",
-          "date": "2027-01-01",
-          "time": "7:15 pm",
-          "format": "digital",
-          "notes": "",
-          "link": "https://arttheatrelongbeach.org/purchase/141970/"
-        },
         {
           "id": "art-theatre-the-debut-2027-01-02-2-20-pm",
           "title": "The Debut",
@@ -3228,6 +3138,33 @@
           "format": "digital",
           "notes": "",
           "link": "https://arttheatrelongbeach.org/purchase/141992/"
+        },
+        {
+          "id": "art-theatre-the-debut-2027-01-04-2-20-pm",
+          "title": "The Debut",
+          "date": "2027-01-04",
+          "time": "2:20 pm",
+          "format": "digital",
+          "notes": "",
+          "link": "https://arttheatrelongbeach.org/purchase/141995/"
+        },
+        {
+          "id": "art-theatre-the-debut-2027-01-04-5-05-pm",
+          "title": "The Debut",
+          "date": "2027-01-04",
+          "time": "5:05 pm",
+          "format": "digital",
+          "notes": "",
+          "link": "https://arttheatrelongbeach.org/purchase/141996/"
+        },
+        {
+          "id": "art-theatre-the-debut-2027-01-04-7-45-pm",
+          "title": "The Debut",
+          "date": "2027-01-04",
+          "time": "7:45 pm",
+          "format": "digital",
+          "notes": "",
+          "link": "https://arttheatrelongbeach.org/purchase/141997/"
         }
       ]
     },
@@ -3239,15 +3176,6 @@
       "url": "https://www.fineartstheatrebh.com",
       "color": "#D4C4A0",
       "screenings": [
-        {
-          "id": "fine-arts-bh-the-cat-returns-howl-s-moving-castle-2027-01-01-7-00-pm",
-          "title": "The Cat Returns / Howl’s Moving Castle",
-          "date": "2027-01-01",
-          "time": "7:00 pm",
-          "format": "digital",
-          "notes": "",
-          "link": "https://www.fineartstheatrebh.com/checkout/seats/4226189/"
-        },
         {
           "id": "fine-arts-bh-ponyo-tales-from-earthsea-2027-01-02-7-00-pm",
           "title": "Ponyo / Tales From Earthsea",
@@ -3276,42 +3204,6 @@
       "url": "https://elcapitantheatre.com",
       "color": "#D4A0A0",
       "screenings": [
-        {
-          "id": "el-capitan-avengers-doomsday-infinity-vision-2027-01-01-10-55-pm",
-          "title": "Avengers: Doomsday (Infinity Vision)",
-          "date": "2027-01-01",
-          "time": "10:55 pm",
-          "format": "digital",
-          "notes": "",
-          "link": "https://elcapitantheatre.com/showings/avengers-doomsday"
-        },
-        {
-          "id": "el-capitan-avengers-doomsday-infinity-vision-2027-01-01-11-00-am",
-          "title": "Avengers: Doomsday (Infinity Vision)",
-          "date": "2027-01-01",
-          "time": "11:00 am",
-          "format": "digital",
-          "notes": "",
-          "link": "https://elcapitantheatre.com/showings/avengers-doomsday"
-        },
-        {
-          "id": "el-capitan-avengers-doomsday-infinity-vision-2027-01-01-3-00-pm",
-          "title": "Avengers: Doomsday (Infinity Vision)",
-          "date": "2027-01-01",
-          "time": "3:00 pm",
-          "format": "digital",
-          "notes": "",
-          "link": "https://elcapitantheatre.com/showings/avengers-doomsday"
-        },
-        {
-          "id": "el-capitan-avengers-doomsday-infinity-vision-2027-01-01-7-00-pm",
-          "title": "Avengers: Doomsday (Infinity Vision)",
-          "date": "2027-01-01",
-          "time": "7:00 pm",
-          "format": "digital",
-          "notes": "",
-          "link": "https://elcapitantheatre.com/showings/avengers-doomsday"
-        },
         {
           "id": "el-capitan-avengers-doomsday-infinity-vision-2027-01-02-10-55-pm",
           "title": "Avengers: Doomsday (Infinity Vision)",
@@ -3379,6 +3271,33 @@
           "id": "el-capitan-avengers-doomsday-infinity-vision-2027-01-03-7-00-pm",
           "title": "Avengers: Doomsday (Infinity Vision)",
           "date": "2027-01-03",
+          "time": "7:00 pm",
+          "format": "digital",
+          "notes": "",
+          "link": "https://elcapitantheatre.com/showings/avengers-doomsday"
+        },
+        {
+          "id": "el-capitan-avengers-doomsday-infinity-vision-2027-01-04-11-00-am",
+          "title": "Avengers: Doomsday (Infinity Vision)",
+          "date": "2027-01-04",
+          "time": "11:00 am",
+          "format": "digital",
+          "notes": "",
+          "link": "https://elcapitantheatre.com/showings/avengers-doomsday"
+        },
+        {
+          "id": "el-capitan-avengers-doomsday-infinity-vision-2027-01-04-3-00-pm",
+          "title": "Avengers: Doomsday (Infinity Vision)",
+          "date": "2027-01-04",
+          "time": "3:00 pm",
+          "format": "digital",
+          "notes": "",
+          "link": "https://elcapitantheatre.com/showings/avengers-doomsday"
+        },
+        {
+          "id": "el-capitan-avengers-doomsday-infinity-vision-2027-01-04-7-00-pm",
+          "title": "Avengers: Doomsday (Infinity Vision)",
+          "date": "2027-01-04",
           "time": "7:00 pm",
           "format": "digital",
           "notes": "",
@@ -3483,6 +3402,15 @@
           "format": "digital",
           "notes": "",
           "link": "https://tickets.laemmle.com/ticketing/325402/62851?fm=30801"
+        },
+        {
+          "id": "laemmle-glendale-birds-of-war-2027-01-04-7-30-pm",
+          "title": "Birds of War",
+          "date": "2027-01-04",
+          "time": "7:30 pm",
+          "format": "digital",
+          "notes": "Q&A with director Janay Boulos.",
+          "link": "https://tickets.laemmle.com/ticketing/325402/62742?fm=30765"
         }
       ]
     },
@@ -3547,6 +3475,34 @@
           "format": "digital",
           "notes": "",
           "link": "https://rooftopcinemaclub.com/us/los-angeles/dtla/screenings/la-la-land-26064"
+        },
+        {
+          "id": "rooftop-cinema-twilight-2027-01-04-7-00-pm",
+          "title": "Twilight",
+          "date": "2027-01-04",
+          "time": "7:00 pm",
+          "format": "digital",
+          "notes": "",
+          "link": "https://rooftopcinemaclub.com/us/los-angeles/dtla/screenings/twilight-26903"
+        }
+      ]
+    },
+    {
+      "id": "culver-theater",
+      "name": "The Culver Theater",
+      "shortName": "Culver",
+      "neighborhood": "Culver City",
+      "url": "https://www.theculvertheater.com",
+      "color": "#B8A0D4",
+      "screenings": [
+        {
+          "id": "culver-theater-movie-mad-mondays-sunset-boulevard-2027-01-04-7-00-pm",
+          "title": "Movie-Mad Mondays: Sunset Boulevard",
+          "date": "2027-01-04",
+          "time": "7:00 pm",
+          "format": "digital",
+          "notes": "",
+          "link": "https://web.theculvertheater.com/order/showtimes/1001-53745/seats"
         }
       ]
     },
@@ -3558,60 +3514,6 @@
       "url": "https://www.thefridacinema.org",
       "color": "#D4908A",
       "screenings": [
-        {
-          "id": "frida-cinema-zi-2027-01-01-1-30-pm",
-          "title": "Zi",
-          "date": "2027-01-01",
-          "time": "1:30 pm",
-          "format": "digital",
-          "notes": "",
-          "link": "https://thefridacinema.org/purchase/2313894/"
-        },
-        {
-          "id": "frida-cinema-chronovisor-2027-01-01-10-30-am",
-          "title": "Chronovisor",
-          "date": "2027-01-01",
-          "time": "10:30 am",
-          "format": "digital",
-          "notes": "",
-          "link": "https://thefridacinema.org/purchase/2313892/"
-        },
-        {
-          "id": "frida-cinema-chronovisor-2027-01-01-4-00-pm",
-          "title": "Chronovisor",
-          "date": "2027-01-01",
-          "time": "4:00 pm",
-          "format": "digital",
-          "notes": "",
-          "link": "https://thefridacinema.org/purchase/2313897/"
-        },
-        {
-          "id": "frida-cinema-werwulf-2027-01-01-5-00-pm",
-          "title": "Werwulf",
-          "date": "2027-01-01",
-          "time": "5:00 pm",
-          "format": "digital",
-          "notes": "",
-          "link": "https://thefridacinema.org/purchase/2313888/"
-        },
-        {
-          "id": "frida-cinema-love-exposure-2027-01-01-7-00-pm",
-          "title": "Love Exposure",
-          "date": "2027-01-01",
-          "time": "7:00 pm",
-          "format": "digital",
-          "notes": "",
-          "link": "https://thefridacinema.org/purchase/2295646/"
-        },
-        {
-          "id": "frida-cinema-werwulf-2027-01-01-8-00-pm",
-          "title": "Werwulf",
-          "date": "2027-01-01",
-          "time": "8:00 pm",
-          "format": "digital",
-          "notes": "",
-          "link": "https://thefridacinema.org/purchase/2313890/"
-        },
         {
           "id": "frida-cinema-werwulf-2027-01-03-11-00-am",
           "title": "Werwulf",
@@ -3665,6 +3567,78 @@
           "format": "digital",
           "notes": "",
           "link": "https://thefridacinema.org/purchase/2295648/"
+        },
+        {
+          "id": "frida-cinema-zi-2027-01-04-1-00-pm",
+          "title": "Zi",
+          "date": "2027-01-04",
+          "time": "1:00 pm",
+          "format": "digital",
+          "notes": "",
+          "link": "https://thefridacinema.org/purchase/2313948/"
+        },
+        {
+          "id": "frida-cinema-chronovisor-2027-01-04-10-30-am",
+          "title": "Chronovisor",
+          "date": "2027-01-04",
+          "time": "10:30 am",
+          "format": "digital",
+          "notes": "",
+          "link": "https://thefridacinema.org/purchase/2313946/"
+        },
+        {
+          "id": "frida-cinema-werwulf-2027-01-04-11-00-am",
+          "title": "Werwulf",
+          "date": "2027-01-04",
+          "time": "11:00 am",
+          "format": "digital",
+          "notes": "",
+          "link": "https://thefridacinema.org/purchase/2313901/"
+        },
+        {
+          "id": "frida-cinema-werwulf-2027-01-04-2-00-pm",
+          "title": "Werwulf",
+          "date": "2027-01-04",
+          "time": "2:00 pm",
+          "format": "digital",
+          "notes": "",
+          "link": "https://thefridacinema.org/purchase/2313905/"
+        },
+        {
+          "id": "frida-cinema-chronovisor-2027-01-04-3-30-pm",
+          "title": "Chronovisor",
+          "date": "2027-01-04",
+          "time": "3:30 pm",
+          "format": "digital",
+          "notes": "",
+          "link": "https://thefridacinema.org/purchase/2313950/"
+        },
+        {
+          "id": "frida-cinema-werwulf-2027-01-04-5-00-pm",
+          "title": "Werwulf",
+          "date": "2027-01-04",
+          "time": "5:00 pm",
+          "format": "digital",
+          "notes": "",
+          "link": "https://thefridacinema.org/purchase/2313911/"
+        },
+        {
+          "id": "frida-cinema-love-exposure-2027-01-04-7-00-pm",
+          "title": "Love Exposure",
+          "date": "2027-01-04",
+          "time": "7:00 pm",
+          "format": "digital",
+          "notes": "",
+          "link": "https://thefridacinema.org/purchase/2295650/"
+        },
+        {
+          "id": "frida-cinema-werwulf-2027-01-04-8-00-pm",
+          "title": "Werwulf",
+          "date": "2027-01-04",
+          "time": "8:00 pm",
+          "format": "digital",
+          "notes": "",
+          "link": "https://thefridacinema.org/purchase/2313915/"
         }
       ]
     },
@@ -7143,13 +7117,13 @@
           "link": "https://www.amctheatres.com/showtimes/all/2027-01-02/burbank/all/149877898"
         },
         {
-          "id": "amc-burbank-jumanji-open-world-2027-01-02-12-00-pm",
-          "title": "Jumanji: Open World",
+          "id": "amc-burbank-artificial-2027-01-02-11-55-am",
+          "title": "Artificial",
           "date": "2027-01-02",
-          "time": "12:00 PM",
+          "time": "11:55 AM",
           "format": "digital",
           "notes": "PG13",
-          "link": "https://www.amctheatres.com/showtimes/all/2027-01-02/burbank/all/149951794"
+          "link": "https://www.amctheatres.com/showtimes/all/2027-01-02/burbank/all/149977177"
         },
         {
           "id": "amc-burbank-artificial-2027-01-02-12-20-pm",
@@ -7503,13 +7477,13 @@
           "link": "https://www.amctheatres.com/showtimes/all/2027-01-02/burbank/all/146286176"
         },
         {
-          "id": "amc-burbank-avengers-doomsday-2027-01-02-8-30-pm",
-          "title": "Avengers: Doomsday",
+          "id": "amc-burbank-werwulf-2027-01-02-8-25-pm",
+          "title": "Werwulf",
           "date": "2027-01-02",
-          "time": "8:30 PM",
+          "time": "8:25 PM",
           "format": "digital",
-          "notes": "PG13",
-          "link": "https://www.amctheatres.com/showtimes/all/2027-01-02/burbank/all/149877939"
+          "notes": "R",
+          "link": "https://www.amctheatres.com/showtimes/all/2027-01-02/burbank/all/149977163"
         },
         {
           "id": "amc-burbank-werwulf-2027-01-02-8-40-pm",
@@ -8196,13 +8170,13 @@
           "link": "https://www.amctheatres.com/showtimes/all/2027-01-03/burbank/all/149504539"
         },
         {
-          "id": "amc-burbank-avengers-doomsday-2027-01-03-8-30-pm",
-          "title": "Avengers: Doomsday",
+          "id": "amc-burbank-werwulf-2027-01-03-8-30-pm",
+          "title": "Werwulf",
           "date": "2027-01-03",
           "time": "8:30 PM",
           "format": "digital",
-          "notes": "PG13",
-          "link": "https://www.amctheatres.com/showtimes/all/2027-01-03/burbank/all/149877919"
+          "notes": "R",
+          "link": "https://www.amctheatres.com/showtimes/all/2027-01-03/burbank/all/149977162"
         },
         {
           "id": "amc-burbank-mr-irrelevant-2027-01-03-8-40-am",
@@ -22475,12 +22449,6 @@
       "name": "The Landmark Westwood",
       "url": "https://www.landmarktheatres.com",
       "note": "Awaiting a dedicated Landmark venue adapter"
-    },
-    {
-      "id": "culver-theater",
-      "name": "The Culver Theater",
-      "url": "https://www.theculvertheater.com",
-      "note": "Awaiting a dedicated venue adapter"
     }
   ],
   "films": {
@@ -22499,30 +22467,6 @@
       "posterPath": "/jIN65qw0Giplo4CshzMrxz204Wn.jpg",
       "overview": "Women enter and exit a science fiction author's life over the course of a few years after the author loses the woman he considers his one true love.",
       "rating": 7.398
-    },
-    "death-proof": {
-      "director": "Quentin Tarantino",
-      "year": 2007,
-      "runtime": 113,
-      "posterPath": "/vtu6H4NWnQVqEp3aanUq3hNeeot.jpg",
-      "overview": "Austin's hottest DJ, Jungle Julia, sets out into the night to unwind with her two friends Shanna and Arlene. Covertly tracking their moves is Stuntman Mike, a scarred rebel leering from behind the whe",
-      "rating": 6.836
-    },
-    "blade-runner-the-final-cut": {
-      "director": "Ridley Scott",
-      "year": 1982,
-      "runtime": 118,
-      "posterPath": "/63N9uy8nd9j7Eog2axPQ8lbr3Wj.jpg",
-      "overview": "In the smog-choked dystopian Los Angeles of 2019, blade runner Rick Deckard is called out of retirement to terminate a quartet of replicants who have escaped to Earth seeking their creator for a way t",
-      "rating": 7.934
-    },
-    "the-further-mis-adventures-of-cliff-booth": {
-      "director": "David Fincher",
-      "year": 2026,
-      "runtime": 143,
-      "posterPath": "/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
-      "overview": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himse",
-      "rating": 7.248
     },
     "demon-seed": {
       "director": "Donald Cammell",
@@ -22555,13 +22499,29 @@
         }
       ]
     },
+    "the-further-mis-adventures-of-cliff-booth": {
+      "director": "David Fincher",
+      "year": 2026,
+      "runtime": 143,
+      "posterPath": "/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
+      "overview": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himse",
+      "rating": 7.242
+    },
+    "death-proof": {
+      "director": "Quentin Tarantino",
+      "year": 2007,
+      "runtime": 113,
+      "posterPath": "/vtu6H4NWnQVqEp3aanUq3hNeeot.jpg",
+      "overview": "Austin's hottest DJ, Jungle Julia, sets out into the night to unwind with her two friends Shanna and Arlene. Covertly tracking their moves is Stuntman Mike, a scarred rebel leering from behind the whe",
+      "rating": 6.837
+    },
     "the-long-goodbye": {
       "director": "Robert Altman",
       "year": 1973,
       "runtime": 112,
       "posterPath": "/16Gu0Vg7tBdoRxg1NJDwlTKx1hG.jpg",
       "overview": "In 1970s Hollywood, Detective Philip Marlowe tries to help a friend who is accused of murdering his wife.",
-      "rating": 7.443,
+      "rating": 7.4,
       "rottenTomatoes": 95,
       "imdbId": "tt0070334",
       "letterboxd": 4.19
@@ -22590,6 +22550,14 @@
       "overview": "In the Salinas Valley in and around World War I, Cal Trask feels he must compete against overwhelming odds with his brother for the love of their father. Cal is frustrated at every turn, from his reac",
       "rating": 7.522
     },
+    "the-flying-deuces": {
+      "director": "A. Edward Sutherland",
+      "year": 1939,
+      "runtime": 69,
+      "posterPath": "/wXXA3s9tzRV7tgiFqhm7Nvu9W8B.jpg",
+      "overview": "Ollie falls in love with a woman. When he discovers she's already married, he unsuccessfully attempts suicide but he and Stan then decide to join the Foreign Legion to get away from their troubles. Wh",
+      "rating": 6.359
+    },
     "coffy": {
       "director": "Jack Hill",
       "year": 1973,
@@ -22604,15 +22572,7 @@
       "runtime": 143,
       "posterPath": "/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
       "overview": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himse",
-      "rating": 7.248
-    },
-    "the-flying-deuces": {
-      "director": "A. Edward Sutherland",
-      "year": 1939,
-      "runtime": 69,
-      "posterPath": "/wXXA3s9tzRV7tgiFqhm7Nvu9W8B.jpg",
-      "overview": "Ollie falls in love with a woman. When he discovers she's already married, he unsuccessfully attempts suicide but he and Stan then decide to join the Foreign Legion to get away from their troubles. Wh",
-      "rating": 6.359
+      "rating": 7.242
     },
     "pulp-fiction": {
       "rottenTomatoes": 92,
@@ -22714,13 +22674,24 @@
       "overview": "Singer-songwriter Winslow Leach seeks revenge on the nefarious music producer Swan, who steals both Winslow's music and his favorite singer for the grand opening of Swan's new rock palace, the Paradis",
       "rating": 7.485
     },
-    "megalopolis": {
-      "director": "Francis Ford Coppola",
-      "year": 2024,
-      "runtime": 138,
-      "posterPath": "/doVWgLdNyK36nEyyZgVsEWFCO1e.jpg",
-      "overview": "In a futuristic New York known as New Rome, visionary architect Cesar Catilina dreams of building \"Megalopolis,\" a utopian city that redefines society’s limits. Opposing him is the corrupt Mayor Frank",
-      "rating": 5.109
+    "fiddler-on-the-roof-in-35mm": {
+      "director": "Norman Jewison",
+      "year": 1971,
+      "runtime": 181,
+      "posterPath": "/qXIv5P7hUroBgn5lLkRcXYe7W4n.jpg",
+      "overview": "In a pre-revolutionary Russia, a poor Jewish milkman struggles with the challenges of a changing world as his daughters fall in love and antisemitism grows.",
+      "rating": 7.733
+    },
+    "best-in-show": {
+      "director": "Christopher Guest",
+      "year": 2000,
+      "runtime": 90,
+      "posterPath": "/qkYBCMN26SxkQww4gLxUXQm5vr4.jpg",
+      "overview": "The tension is palpable, the excitement is mounting and the heady scent of competition is in the air as hundreds of eager contestants from across America prepare to take part in what is undoubtedly on",
+      "rating": 6.884,
+      "rottenTomatoes": 93,
+      "imdbId": "tt0218839",
+      "letterboxd": 3.87
     },
     "the-warriors": {
       "director": "Walter Hill",
@@ -22745,17 +22716,6 @@
         }
       ]
     },
-    "best-in-show": {
-      "director": "Christopher Guest",
-      "year": 2000,
-      "runtime": 90,
-      "posterPath": "/qkYBCMN26SxkQww4gLxUXQm5vr4.jpg",
-      "overview": "The tension is palpable, the excitement is mounting and the heady scent of competition is in the air as hundreds of eager contestants from across America prepare to take part in what is undoubtedly on",
-      "rating": 6.9,
-      "rottenTomatoes": 93,
-      "imdbId": "tt0218839",
-      "letterboxd": 3.87
-    },
     "streets-of-fire": {
       "director": "Walter Hill",
       "year": 1984,
@@ -22770,26 +22730,15 @@
       "runtime": 116,
       "posterPath": "/dIjwNLwbs3ySlBNmNf6EE0cFIY8.jpg",
       "overview": "The residents of San Francisco are becoming drone-like shadows of their former selves, and as the phenomenon spreads, two Department of Health workers uncover the horrifying truth.",
-      "rating": 7.219
+      "rating": 7.218
     },
-    "moonstruck": {
-      "director": "Norman Jewison",
-      "year": 1987,
-      "runtime": 102,
-      "posterPath": "/2mnVWpvsHEHHnfvLn1NXYVvBGl5.jpg",
-      "overview": "37-year-old Italian-American widow Loretta Castorini believes she is unlucky in love, and so accepts a marriage proposal from her boyfriend Johnny, even though she doesn't love him. When she meets his",
-      "rating": 6.8
-    },
-    "sorcerer": {
-      "director": "William Friedkin",
-      "year": 1977,
-      "runtime": 122,
-      "posterPath": "/2b7oexm173SF1FSEq0DdgxZZNRH.jpg",
-      "overview": "Four men from different countries flee to an impoverished South American village, Povernir, to hide from their pasts. When an oil well explodes, chaos and barbarism roam the streets. Desperate to leav",
-      "rating": 7.474,
-      "rottenTomatoes": 84,
-      "imdbId": "tt0076740",
-      "letterboxd": 4.27
+    "artificial": {
+      "director": "Luca Guadagnino",
+      "year": 2026,
+      "runtime": 141,
+      "posterPath": "/zxsXhi17ItiLakD3mDFgU1C6SFf.jpg",
+      "overview": "When brilliant computer scientist Ilya Sutskever makes an historic breakthrough, he partners with Bay Area tech entrepreneur Sam Altman, which kicks off an AI arms race.",
+      "rating": 7.714
     },
     "the-insider": {
       "director": "Michael Mann",
@@ -22797,7 +22746,7 @@
       "runtime": 158,
       "posterPath": "/3BYhikNhkWALAbpAdoL0rcBrl5A.jpg",
       "overview": "A research chemist comes under personal and professional attack when he decides to appear in a 60 Minutes exposé on Big Tobacco.",
-      "rating": 7.474
+      "rating": 7.475
     },
     "last-year-at-marienbad": {
       "director": "Alain Resnais",
@@ -22829,23 +22778,64 @@
       "runtime": 93,
       "posterPath": "/tAgTf64XKK5ir7w5C7dnB53jWWG.jpg",
       "overview": "This simple romantic tragedy begins in 1957. Guy Foucher, a 20-year-old French auto mechanic, has fallen in love with 17-year-old Geneviève Emery, an employee in her widowed mother's chic but financia",
-      "rating": 7.421
+      "rating": 7.422
     },
-    "horse-feathers-a-night-in-casablanca": {
-      "director": "Norman Z. McLeod",
-      "year": 1932,
-      "runtime": 68,
-      "posterPath": "/o6QDFY1EYnp2OpxgsljqA9aPpLx.jpg",
-      "overview": "Quincy Adams Wagstaff, the new president of Huxley U, hires bumblers Baravelli and Pinky to help his school win the big football game against rival Darwin U.",
-      "rating": 6.902
+    "la-bola-negra": {
+      "director": "Javier Ambrossi",
+      "year": 2026,
+      "runtime": 159,
+      "posterPath": "/jT5SR5qc9KvVg7HUEmjMWEUYMce.jpg",
+      "overview": "The intertwined lives of three men in three different eras, three lives intimately linked by sexuality and desire, pain, and legacy.",
+      "rating": 7.8
     },
-    "phantom-thread-in-70mm": {
-      "director": "Paul Thomas Anderson",
-      "year": 2017,
-      "runtime": 130,
-      "posterPath": "/hgoWjp9Sh0MI97eAMZCnIoVfgvq.jpg",
-      "overview": "In 1950s London, a renowned dressmaker's meticulous lifestyle begins drastically changing as his relationship with his young muse intensifies.",
-      "rating": 7.313
+    "ray-gunn": {
+      "director": "Brad Bird",
+      "year": 2026,
+      "runtime": 120,
+      "posterPath": "/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
+      "overview": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
+      "rating": 7.823
+    },
+    "the-maltese-falcon": {
+      "director": "John Huston",
+      "year": 1941,
+      "runtime": 100,
+      "posterPath": "/bf4o6Uzw5wqLjdKwRuiDrN1xyvl.jpg",
+      "overview": "A private detective takes on a case that involves him with three eccentric criminals, a beautiful liar, and their quest for a priceless statuette.",
+      "rating": 7.696,
+      "afi100": 31,
+      "rottenTomatoes": 99,
+      "letterboxd": 4.1,
+      "reviews": [
+        {
+          "critic": "Roger Ebert",
+          "publication": "Chicago Sun-Times",
+          "quote": "The first great detective film noir, the first to show that the weights and measures of pulp fiction could produce art."
+        },
+        {
+          "critic": "Peter Bradshaw",
+          "publication": "The Guardian",
+          "quote": "A masterpiece of hardboiled cinema that remains endlessly rewatchable and quotable."
+        }
+      ],
+      "podcasts": [
+        {
+          "name": "Unspooled",
+          "episode": "The Maltese Falcon"
+        },
+        {
+          "name": "Filmspotting",
+          "episode": "John Huston Marathon: The Maltese Falcon"
+        }
+      ]
+    },
+    "the-big-sleep-1946": {
+      "director": "Howard Hawks",
+      "year": 1946,
+      "runtime": 114,
+      "posterPath": "/lraHo9D8c0YWfxsKqT5P5sVqMKN.jpg",
+      "overview": "Private Investigator Philip Marlowe is hired by wealthy General Sternwood regarding a matter involving his youngest daughter Carmen. Before the complex case is over, Marlowe sees murder, blackmail, de",
+      "rating": 7.598
     },
     "2001-a-space-odyssey-in-70mm": {
       "director": "Stanley Kubrick",
@@ -22853,7 +22843,7 @@
       "runtime": 149,
       "posterPath": "/ve72VxNqjGM69Uky4WTo2bK6rfq.jpg",
       "overview": "Humanity finds a mysterious object buried beneath the lunar surface and sets off to find its origins with the help of HAL 9000, the world's most advanced super computer.",
-      "rating": 8.043
+      "rating": 8
     },
     "a-streetcar-named-desire": {
       "director": "Elia Kazan",
@@ -22870,6 +22860,14 @@
       "posterPath": "/htEr0vyHbU7FMr8qvTguTmaTvES.jpg",
       "overview": "At the dawn of the Space Race, seven test pilots set out to become the first American astronauts to enter space. However, the road to making history brings momentous challenges.",
       "rating": 7.395
+    },
+    "minotaur-loveless": {
+      "director": "Andrei Zvyagintsev",
+      "year": 2026,
+      "runtime": 142,
+      "posterPath": "/bM37B5CuMWrPyGPpNsKzTGict4Q.jpg",
+      "overview": "When Gleb, a successful company director, finds himself under siege from mounting corporate pressures, an increasingly unstable world, and the discovery of his wife's affair, the collapse of his caref",
+      "rating": 7.351
     },
     "the-dark-crystal": {
       "director": "Jim Henson",
@@ -22901,7 +22899,7 @@
       "runtime": 142,
       "posterPath": "/bM37B5CuMWrPyGPpNsKzTGict4Q.jpg",
       "overview": "When Gleb, a successful company director, finds himself under siege from mounting corporate pressures, an increasingly unstable world, and the discovery of his wife's affair, the collapse of his caref",
-      "rating": 7.348
+      "rating": 7.351
     },
     "vertigo": {
       "director": "Alfred Hitchcock",
@@ -22909,7 +22907,7 @@
       "runtime": 128,
       "posterPath": "/15uOEfqBNTVtDUT7hGBVCka0rZz.jpg",
       "overview": "A retired San Francisco detective suffering from acrophobia investigates the strange activities of an old friend's wife, all the while becoming dangerously obsessed with her.",
-      "rating": 8.131
+      "rating": 8.1
     },
     "the-dark-knight-on-35mm": {
       "director": "Christopher Nolan",
@@ -22943,7 +22941,7 @@
       "runtime": 197,
       "posterPath": "/8G7NkGFbUzsdngfDTYU3tlgKkVp.jpg",
       "overview": "Director of a care facility for the elderly, Marie-Lou strives to introduce an innovative care philosophy based on listening and respecting residents’ dignity, despite resistance from part of her staf",
-      "rating": 7.917
+      "rating": 7.934
     },
     "inside-out": {
       "director": "Pete Docter",
@@ -22991,7 +22989,7 @@
       "runtime": 85,
       "posterPath": "/7YEjLotGpVYVcGGKpqfHX8aDfNJ.jpg",
       "overview": "Lucky Jackson arrives in Las Vegas with his car literally in tow ready for the first Grand Prix — once he has the money for an engine. He gets the cash easily enough but mislays it when the pretty poo",
-      "rating": 6.091
+      "rating": 6.096
     },
     "days-of-heaven": {
       "director": "Terrence Malick",
@@ -23151,7 +23149,7 @@
       "runtime": 97,
       "posterPath": "/zVvyTrcZQb7kC2DPDzyo25WcxXp.jpg",
       "overview": "Robbie, a local rock star turned wedding singer, is dumped on the day of his wedding. Meanwhile, waitress Julia finally sets a wedding date with her fiancée Glenn. When Julia and Robbie meet and hit i",
-      "rating": 6.76
+      "rating": 6.8
     },
     "the-good-the-bad-the-weird-on-35mm": {
       "director": "Kim Jee-woon",
@@ -23236,10 +23234,10 @@
       "runtime": 105,
       "posterPath": "/i0ynvZ89tV1t8MAL9FmeQELfXH0.jpg",
       "overview": "FBI agent Neville Flynn boards a flight from Honolulu, Hawaii to Los Angeles, escorting a key witness to testify against a mob boss at an upcoming trial. An on-board assassin releases a crate full of ",
-      "rating": 5.476
+      "rating": 5.5
     },
     "one-hundred-and-one-dalmatians": {
-      "director": "Hamilton Luske",
+      "director": "Clyde Geronimi",
       "year": 1961,
       "runtime": 79,
       "posterPath": "/kSlYq6FrBUviGSEh8v4L9nrSnBT.jpg",
@@ -23284,7 +23282,7 @@
       "runtime": 92,
       "posterPath": "/zieczjWnvalaxwX5EQASEx0on5f.jpg",
       "overview": "The deep conversation between a Japanese architect and a French actress forms the basis of this celebrated French film, considered one of the vanguard productions of the French New Wave. Set in Hirosh",
-      "rating": 7.666
+      "rating": 7.7
     },
     "the-trip": {
       "director": "Michael Winterbottom",
@@ -23294,21 +23292,13 @@
       "overview": "When Steve Coogan is asked by The Observer to tour the country's finest restaurants, he envisions it as the perfect getaway with his beautiful girlfriend. But, when she backs out on him, he has no one",
       "rating": 6.66
     },
-    "rumble-fish": {
-      "director": "Francis Ford Coppola",
-      "year": 1983,
-      "runtime": 94,
-      "posterPath": "/nwIUWs7cexC8Wk9c6ey8nFltAZd.jpg",
-      "overview": "Absent-minded street thug Rusty James struggles to live up to his legendary older brother's reputation, and longs for the days of gang warfare.",
-      "rating": 6.986
-    },
     "the-spongebob-squarepants-movie": {
       "director": "Stephen Hillenburg",
       "year": 2004,
       "runtime": 87,
       "posterPath": "/1rvzKV1d18EbDVaEd4VDzK3cgnY.jpg",
       "overview": "There's trouble brewing in Bikini Bottom. Someone has stolen King Neptune's crown, and it looks like Mr. Krab, SpongeBob's boss, is the culprit. Though he's just been passed over for the promotion of ",
-      "rating": 7.119
+      "rating": 7.1
     },
     "johnny-mnemonic-in-black-white": {
       "director": "Robert Longo",
@@ -23356,7 +23346,7 @@
       "runtime": 145,
       "posterPath": "/sP27Qm4THyRZyHjHYMfIDtJP6YE.jpg",
       "overview": "A man wanders out of the desert not knowing who he is. His brother finds him, and helps to pull his memory back of the life he led before he walked out on his family and disappeared four years earlier",
-      "rating": 8.1
+      "rating": 8.085
     },
     "monty-python-and-the-holy-grail": {
       "director": "Terry Jones",
@@ -23375,7 +23365,7 @@
       "rating": 7.25
     },
     "the-last-unicorn": {
-      "director": "Jules Bass",
+      "director": "Arthur Rankin Jr.",
       "year": 1982,
       "runtime": 93,
       "posterPath": "/MRHFtXTjxC74MGCzHACcuqvHiw.jpg",
@@ -23507,7 +23497,7 @@
       "runtime": 103,
       "posterPath": "/8GSjw941Maq4oDvbYqbyc6UM8WH.jpg",
       "overview": "A driver and mechanic drag racing for money cross paths with a female hitchhiker and a drifter who challenges them to a cross-country race.",
-      "rating": 6.955
+      "rating": 6.956
     },
     "mulholland-dr": {
       "director": "David Lynch",
@@ -23571,7 +23561,7 @@
       "runtime": 96,
       "posterPath": "/kNbaxEsnCyWBTfANVPHayujBsxp.jpg",
       "overview": "When the nefarious Dark Helmet hatches a plan to snatch Princess Vespa and steal her planet's air, space-bum-for-hire Lone Starr and his clueless sidekick fly to the rescue. Along the way, they meet Y",
-      "rating": 6.889
+      "rating": 6.888
     },
     "dredd": {
       "director": "Pete Travis",
@@ -23603,7 +23593,7 @@
       "runtime": 133,
       "posterPath": "/7IiTTgloJzvGI1TAYymCfbfl3vT.jpg",
       "overview": "All unemployed, Ki-taek's family takes peculiar interest in the wealthy and glamorous Parks for their livelihood until they get entangled in an unexpected incident.",
-      "rating": 8.49
+      "rating": 8.489
     },
     "zebraman": {
       "director": "Takashi Miike",
@@ -23623,13 +23613,24 @@
       "afi100": 3,
       "letterboxd": 4.28
     },
+    "sorcerer": {
+      "director": "William Friedkin",
+      "year": 1977,
+      "runtime": 122,
+      "posterPath": "/2b7oexm173SF1FSEq0DdgxZZNRH.jpg",
+      "overview": "Four men from different countries flee to an impoverished South American village, Povernir, to hide from their pasts. When an oil well explodes, chaos and barbarism roam the streets. Desperate to leav",
+      "rating": 7.473,
+      "rottenTomatoes": 84,
+      "imdbId": "tt0076740",
+      "letterboxd": 4.27
+    },
     "velvet-goldmine": {
       "director": "Todd Haynes",
       "year": 1998,
       "runtime": 123,
       "posterPath": "/4EJkObEJFvXCuoVqOP7XBXGqdQ1.jpg",
       "overview": "Almost a decade since larger-than-life glam-rock enigma Brian Slade disappeared from public eye, an investigative journalist is on assignment to uncover the truth behind his former idol.",
-      "rating": 6.87
+      "rating": 6.872
     },
     "mallrats": {
       "director": "Kevin Smith",
@@ -23669,7 +23670,7 @@
       "runtime": 104,
       "posterPath": "/lYfRc57Kx9VgLZ48iulu0HKnM15.jpg",
       "overview": "Toon star Roger is worried that his wife Jessica is playing pattycake with someone else, so the studio hires detective Eddie Valiant to snoop on her. But the stakes are quickly raised when Marvin Acme",
-      "rating": 7.545,
+      "rating": 7.544,
       "rottenTomatoes": 96,
       "imdbId": "tt0096438",
       "letterboxd": 3.97
@@ -23765,6 +23766,14 @@
       "overview": "Filmed at night from Tel Aviv rooftops, this investigative documentary examines the civilian casualties of Israel's military operations in Gaza and the systems behind targeted killings of Palestinians",
       "rating": 8.057
     },
+    "possible-love": {
+      "director": "Lee Chang-dong",
+      "year": 2026,
+      "runtime": 167,
+      "posterPath": "/dLz9yHeLw4x4sD0WTSNi7HuK2ke.jpg",
+      "overview": "Documentary filmmaker Ye-ji and her wealthy husband Sang-woo cross paths with Ho-seok, a laid-off, traumatized striker, and his wife, Mi-ok. As filming pulls them together, socioeconomic imbalances an",
+      "rating": 7.365
+    },
     "musk": {
       "director": "Alex Gibney",
       "year": 2026,
@@ -23787,55 +23796,7 @@
       "runtime": 175,
       "posterPath": "/1CfIdJEAm3m1bgZ0jgjmZRxiCi5.jpg",
       "overview": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enig",
-      "rating": 8.241
-    },
-    "la-bola-negra": {
-      "director": "Javier Ambrossi",
-      "year": 2026,
-      "runtime": 159,
-      "posterPath": "/jT5SR5qc9KvVg7HUEmjMWEUYMce.jpg",
-      "overview": "The intertwined lives of three men in three different eras, three lives intimately linked by sexuality and desire, pain, and legacy.",
-      "rating": 7.796
-    },
-    "possible-love": {
-      "director": "Lee Chang-dong",
-      "year": 2026,
-      "runtime": 167,
-      "posterPath": "/dLz9yHeLw4x4sD0WTSNi7HuK2ke.jpg",
-      "overview": "Documentary filmmaker Ye-ji and her wealthy husband Sang-woo cross paths with Ho-seok, a laid-off, traumatized striker, and his wife, Mi-ok. As filming pulls them together, socioeconomic imbalances an",
-      "rating": 7.349
-    },
-    "stranger-than-paradise": {
-      "director": "Jim Jarmusch",
-      "year": 1984,
-      "runtime": 90,
-      "posterPath": "/Q9wdlNjBOti4JhAjAQXphzShw3.jpg",
-      "overview": "New York layabout Willie forms an unexpected bond with his young Hungarian cousin Eva when she pays him a surprise visit. Later, Eva moves in with their aunt in Cleveland, and Willie takes his best fr",
-      "rating": 7.152
-    },
-    "the-hudsucker-proxy": {
-      "director": "Joel Coen",
-      "year": 1994,
-      "runtime": 111,
-      "posterPath": "/bp5Kg9iT9oSXsECgDkNJVqvIrxX.jpg",
-      "overview": "A naive business graduate is installed as president of a manufacturing company as part of a stock scam.",
-      "rating": 7.06
-    },
-    "bridget-jones-s-diary": {
-      "director": "Sharon Maguire",
-      "year": 2001,
-      "runtime": 97,
-      "posterPath": "/olMTi7uCaec9Yr3Ar07D2SIja1G.jpg",
-      "overview": "Bridget Jones is an average woman struggling against expectations. As a New Year's resolution, Bridget decides to take control of her life, starting by keeping a diary in which she will always tell th",
-      "rating": 6.731
-    },
-    "rent": {
-      "director": "Chris Columbus",
-      "year": 2005,
-      "runtime": 135,
-      "posterPath": "/fomBrfOHWxlaVcjPk4yCQgIwAnh.jpg",
-      "overview": "In New York City's gritty East Village, a group of bohemians strive for success and acceptance while enduring the obstacles of poverty, illness and the AIDS epidemic.",
-      "rating": 6.837
+      "rating": 8.248
     },
     "fat-city": {
       "director": "John Huston",
@@ -23859,7 +23820,7 @@
       "runtime": 140,
       "posterPath": "/b1RBy3l297N0c7PHjlz35cClWju.jpg",
       "overview": "12-year-old Dre Parker could've been the most popular kid in Detroit, but his mother's latest career move has landed him in China. Dre immediately falls for his classmate Mei Ying but the cultural dif",
-      "rating": 6.562
+      "rating": 6.561
     },
     "chronovisor": {
       "director": "Kevin Walker",
@@ -23901,6 +23862,22 @@
       "overview": "While vacationing in the countryside at his childhood home, a woman suddenly reveals to her husband that she is expecting a child – but not his.",
       "rating": 7.1
     },
+    "the-mist": {
+      "director": "Frank Darabont",
+      "year": 2007,
+      "runtime": 126,
+      "posterPath": "/c4UgUKZjM0Qzy5t4hAXSOFHYsnb.jpg",
+      "overview": "After a violent storm, a dense cloud of mist envelops a small Maine town, trapping David Drayton and his five-year-old son in a local grocery store with other local residents. They soon discover that ",
+      "rating": 6.966
+    },
+    "cinematic-void-presents-cold-eyes-of-fear": {
+      "director": "Enzo G. Castellari",
+      "year": 1971,
+      "runtime": 92,
+      "posterPath": "/i14mciipGBf8vcztgH7DufC0te3.jpg",
+      "overview": "Against a backdrop of Swingin' 60s London a young playboy type \"steals\" a beautiful Italian girl from her elderly date and suggests she comes back to his place for some good times. \"His place\" being o",
+      "rating": 4.891
+    },
     "remake": {
       "director": "Dino Mustafić",
       "year": 2003,
@@ -23935,13 +23912,13 @@
       "overview": "In Tehran’s underground art scene, Pari, a theater director, and Hanna, a dancer, are roommates, best friends, actors, and professional partners, navigating rehearsals, performances, and the quiet rit",
       "rating": 0
     },
-    "mouse": {
-      "director": "Alex Thompson",
+    "fjord": {
+      "director": "Cristian Mungiu",
       "year": 2026,
-      "runtime": 121,
-      "posterPath": "/1tbzK7hRU0ZBGfausD5xEZHp9ju.jpg",
-      "overview": "When an introverted high-schooler's life is suddenly upended at the start of the summer, she forms unexpected bonds while navigating the fraught, fragile, and often funny stages of grief.",
-      "rating": 7
+      "runtime": 147,
+      "posterPath": "/3PPPIeSdeivjUn3O9RahGiaJ9b8.jpg",
+      "overview": "Mihai and Lisbet Gheorghiu leave their life behind in Romania and move with their children to a remote village in Norway, hoping to rebuild their lives near Lisbet's family. There, they grow close to ",
+      "rating": 7.284
     },
     "once-upon-a-time-in-harlem": {
       "director": "David Greaves",
@@ -23950,6 +23927,30 @@
       "posterPath": "/qHYA58sAbkHCGAztm5EZgSozQSZ.jpg",
       "overview": "A decade after his death, genre-defying filmmaker William Greaves has one last trick up his sleeve with what he considered the most important event he captured on film: a 1972 party he engineered with",
       "rating": 7.75
+    },
+    "club-kid": {
+      "director": "Jordan Firstman",
+      "year": 2026,
+      "runtime": 122,
+      "posterPath": "/o1qMU0ZB5XDX8IXJFFu3AkhOqjh.jpg",
+      "overview": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
+      "rating": 7.636
+    },
+    "fatherland": {
+      "director": "Paweł Pawlikowski",
+      "year": 2026,
+      "runtime": 82,
+      "posterPath": "/oNejN1l69nBF8LdQwy5FkAQZT44.jpg",
+      "overview": "In 1949, German writer Thomas Mann and his daughter Erika embark on a road trip across a Germany in ruins, from US-dominated Frankfurt to Soviet-controlled Weimar.",
+      "rating": 7.198
+    },
+    "mouse": {
+      "director": "Kelly O'Sullivan",
+      "year": 2026,
+      "runtime": 121,
+      "posterPath": "/1tbzK7hRU0ZBGfausD5xEZHp9ju.jpg",
+      "overview": "When an introverted high-schooler's life is suddenly upended at the start of the summer, she forms unexpected bonds while navigating the fraught, fragile, and often funny stages of grief.",
+      "rating": 7
     },
     "josephine": {
       "director": "Beth de Araújo",
@@ -23967,29 +23968,13 @@
       "overview": "Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafia, family bonds begin to fray with ",
       "rating": 7.031
     },
-    "fatherland": {
-      "director": "Paweł Pawlikowski",
-      "year": 2026,
-      "runtime": 82,
-      "posterPath": "/oNejN1l69nBF8LdQwy5FkAQZT44.jpg",
-      "overview": "In 1949, German writer Thomas Mann and his daughter Erika embark on a road trip across a Germany in ruins, from US-dominated Frankfurt to Soviet-controlled Weimar.",
-      "rating": 7.2
-    },
-    "club-kid": {
-      "director": "Jordan Firstman",
-      "year": 2026,
-      "runtime": 122,
-      "posterPath": "/o1qMU0ZB5XDX8IXJFFu3AkhOqjh.jpg",
-      "overview": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
-      "rating": 7.641
-    },
-    "fjord": {
-      "director": "Cristian Mungiu",
-      "year": 2026,
-      "runtime": 147,
-      "posterPath": "/3PPPIeSdeivjUn3O9RahGiaJ9b8.jpg",
-      "overview": "Mihai and Lisbet Gheorghiu leave their life behind in Romania and move with their children to a remote village in Norway, hoping to rebuild their lives near Lisbet's family. There, they grow close to ",
-      "rating": 7.284
+    "black-dynamite": {
+      "director": "Scott Sanders",
+      "year": 2009,
+      "runtime": 85,
+      "posterPath": "/u3oWQDz0JggzzsVlsuHY7XVxp5Y.jpg",
+      "overview": "This is the story of 1970s African-American action legend Black Dynamite. The Man killed his brother, pumped heroin into local orphanages, and flooded the ghetto with adulterated malt liquor. Black Dy",
+      "rating": 7.069
     },
     "the-debut": {
       "director": "Jesse Eisenberg",
@@ -23997,15 +23982,7 @@
       "runtime": 105,
       "posterPath": "/qk8qWJxM9hZSbSjSoEz0LAzcoPb.jpg",
       "overview": "When Mona Friedman is cast in a bit part at a small community theater, she transforms from a shy, unassuming housewife into a zealous method actor willing to do anything to protect the artistic integr",
-      "rating": 7.38
-    },
-    "the-cat-returns-howl-s-moving-castle": {
-      "director": "Hiroyuki Morita",
-      "year": 2002,
-      "runtime": 75,
-      "posterPath": "/pqyY7IEWkCWNZ7EuRStQaJITEta.jpg",
-      "overview": "Young Haru rescues a cat from being run over, but soon learns it's no ordinary feline; it happens to be the Prince of the Cats.",
-      "rating": 7.1
+      "rating": 7.404
     },
     "ponyo-tales-from-earthsea": {
       "director": "Hayao Miyazaki",
@@ -24013,7 +23990,7 @@
       "runtime": 100,
       "posterPath": "/yp8vEZflGynlEylxEesbYasc06i.jpg",
       "overview": "When Sosuke, a young boy who lives on a clifftop overlooking the sea, rescues a stranded goldfish named Ponyo, he discovers more than he bargained for. Ponyo is a curious, energetic young creature who",
-      "rating": 7.753
+      "rating": 7.754
     },
     "the-secret-world-of-arrietty-from-up-on-poppy-hill": {
       "director": "Hiromasa Yonebayashi",
@@ -24121,7 +24098,7 @@
       "runtime": 108,
       "posterPath": "/5MwkWH9tYHv3mV9OdYTMR5qreIz.jpg",
       "overview": "Joel Barish, heartbroken that his girlfriend underwent a procedure to erase him from her memory, decides to do the same. However, as he watches his memories of her fade away, he realises that he still",
-      "rating": 8.1
+      "rating": 8.09
     },
     "the-notebook": {
       "director": "Nick Cassavetes",
@@ -24134,13 +24111,13 @@
       "imdbId": "tt0332280",
       "letterboxd": 3.87
     },
-    "zi": {
-      "director": "Kogonada",
-      "year": 2026,
-      "runtime": 99,
-      "posterPath": "/k0MdqAUD3PsdgjDGBNGhP5E0Xct.jpg",
-      "overview": "In Hong Kong, a young woman haunted by visions of her future self meets a stranger who changes the course of her night -- and possibly her life.",
-      "rating": 0
+    "twilight": {
+      "director": "Catherine Hardwicke",
+      "year": 2008,
+      "runtime": 122,
+      "posterPath": "/3Gkb6jm6962ADUPaCBqzz9CTbn9.jpg",
+      "overview": "When Bella Swan moves to a small town in the Pacific Northwest, she falls in love with Edward Cullen, a mysterious classmate who reveals himself to be a 108-year-old vampire. Despite Edward's repeated",
+      "rating": 6.266
     },
     "werwulf": {
       "director": "Robert Eggers",
@@ -24148,7 +24125,15 @@
       "runtime": 121,
       "posterPath": "/imnkSt4PSQpxIuyiRpJCiLk3SZz.jpg",
       "overview": "In medieval England, a mute peasant leads a quiet life raising a family on their farm, but he's cursed to transform into a murderous werewolf with each full moon. When a hunting party, charged by the ",
-      "rating": 7.494
+      "rating": 7.4
+    },
+    "zi": {
+      "director": "Kogonada",
+      "year": 2026,
+      "runtime": 99,
+      "posterPath": "/k0MdqAUD3PsdgjDGBNGhP5E0Xct.jpg",
+      "overview": "In Hong Kong, a young woman haunted by visions of her future self meets a stranger who changes the course of her night -- and possibly her life.",
+      "rating": 0
     },
     "love-exposure": {
       "director": "Sion Sono",
@@ -24164,7 +24149,7 @@
       "runtime": 121,
       "posterPath": "/qGFuvcXqQdXS5ZNblDlVTOmK6mq.jpg",
       "overview": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home—as Jumanji breaks free of its console, unleashing its chaos into our world.",
-      "rating": 6.875
+      "rating": 6.904
     },
     "the-angry-birds-movie-3": {
       "director": "John Rice",
@@ -24172,15 +24157,7 @@
       "runtime": 98,
       "posterPath": "/xyml31x5gu23tOMIFJ43XO4aTD6.jpg",
       "overview": "Red faces his greatest challenge yet—surviving fatherhood… while saving the world.",
-      "rating": 6.9
-    },
-    "artificial": {
-      "director": "Luca Guadagnino",
-      "year": 2026,
-      "runtime": 141,
-      "posterPath": "/zxsXhi17ItiLakD3mDFgU1C6SFf.jpg",
-      "overview": "When brilliant computer scientist Ilya Sutskever makes an historic breakthrough, he partners with Bay Area tech entrepreneur Sam Altman, which kicks off an AI arms race.",
-      "rating": 7.3
+      "rating": 6.6
     },
     "disney-s-hexed": {
       "director": "Jason Hand",
@@ -24188,15 +24165,15 @@
       "runtime": 103,
       "posterPath": "/yykeYKbDBM9eUMJUucaaDo2mi1p.jpg",
       "overview": "An impulsive and unconventional teenage girl named Billie discovers secret magical abilities which, once unleashed, hurtle her into a spectacle-filled journey out of suburbia and into a vast witch rea",
-      "rating": 6.484
+      "rating": 6.503
     },
     "avengers-doomsday": {
       "director": "Joe Russo",
       "year": 2026,
       "runtime": 152,
-      "posterPath": "/3DSrNTHvf7Kiaz6yCqx1665pm9T.jpg",
+      "posterPath": "/bh2OuKvq19jBHsloUVCfPSZZw81.jpg",
       "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
-      "rating": 6.472
+      "rating": 6.465
     },
     "look-back": {
       "director": "Kiyotaka Oshiyama",
@@ -24212,7 +24189,7 @@
       "runtime": 159,
       "posterPath": "/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
       "overview": "24 years before The Hunger Games, Haymitch Abernathy enters the 50th Hunger Games, also known as the Second Quarter Quell, setting in motion a rebellion that will change Panem forever.",
-      "rating": 7.561
+      "rating": 7.558
     },
     "dune-part-three": {
       "director": "Denis Villeneuve",
@@ -24220,7 +24197,7 @@
       "runtime": 151,
       "posterPath": "/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
       "overview": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, an",
-      "rating": 7.397
+      "rating": 7.394
     },
     "mr-irrelevant": {
       "director": "Jonathan Levine",
@@ -24228,7 +24205,7 @@
       "runtime": 125,
       "posterPath": "/v9xESDLVKXw9CqzbzA7MNWs1ROT.jpg",
       "overview": "The last player selected in the 1983 NFL draft by the New York Giants, underdog John Tuggle defies expectations on and off the field for head coach Bill Parcells, his newfound love, and his team, prov",
-      "rating": 7.917
+      "rating": 7.769
     },
     "focker-in-law": {
       "director": "John Hamburg",
@@ -24236,7 +24213,7 @@
       "runtime": 105,
       "posterPath": "/3WtMvpa21veH78hTvXATpuyA2N.jpg",
       "overview": "Henry, son of Greg and Pam Focker, aims to marry Olivia, a strong-willed former hostage negotiator who appears to be his complete mismatch. To Greg's shock, father-in-law Jack Byrnes takes a liking to",
-      "rating": 6.709
+      "rating": 6.722
     },
     "the-liberation": {
       "director": "Guy Nattiv",
@@ -24252,7 +24229,7 @@
       "runtime": 109,
       "posterPath": "/zspiaAnb9UPvmo3q1tPbqNSR0NI.jpg",
       "overview": "After a shared tragedy, married couple Patrick and Abigail travel to a secluded new-age retreat in New Mexico for healing. As Abigail leans deeper into the teachings of enigmatic group leader Ella-Ros",
-      "rating": 10
+      "rating": 6.5
     },
     "mysaa": {
       "director": "Rawindra Pulle",
@@ -24260,7 +24237,7 @@
       "runtime": 149,
       "posterPath": "/rJa7VbffwJcGatv7bFISTlma5FQ.jpg",
       "overview": "A fearless young police officer faces institutional corruption and political unrest in her pursuit of a serial killer with links to her own tragic past.",
-      "rating": 2
+      "rating": 3.5
     },
     "zero-a-d-the-birth-of-christ": {
       "director": "Alejandro Monteverde",
@@ -24273,7 +24250,7 @@
     "king": {
       "director": "Siddharth Anand",
       "year": 2026,
-      "runtime": 197,
+      "runtime": 188,
       "posterPath": "/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg",
       "overview": "A ruthless assassin known as King finds his life taking an unexpected turn when he crosses paths with Mahek, a young woman seeking vengeance for the brutal murder of her family. As he takes her under ",
       "rating": 6
@@ -24284,15 +24261,15 @@
       "runtime": 128,
       "posterPath": "/dvIH9e3WyiyRwFaZF6D8k3FBJgp.jpg",
       "overview": "An unknown actor with an unshakable belief that he wasn't just meant to write Rocky—he was meant to be Rocky Balboa. Told \"no\" at every turn, Sylvester Stallone bets everything on himself, refusing to",
-      "rating": 8.215
+      "rating": 8.21
     },
     "coward": {
       "director": "Lukas Dhont",
       "year": 2026,
       "runtime": 127,
-      "posterPath": "/jhBDAdVy7qPglzcBsPDMJXQ9Cls.jpg",
+      "posterPath": "/zNXWZSpkcPIfhVuLcRFq9Pe1JU0.jpg",
       "overview": "Surrounded by brutality but bound by a tender intimacy, two World War I soldiers find a fragile sanctuary of love and art amid the shadows of the Belgian trenches.",
-      "rating": 7.434
+      "rating": 7.4
     },
     "puella-magi-madoka-magica-the-movie-rebellion": {
       "director": "Yukihiro Miyamoto",
@@ -24301,6 +24278,94 @@
       "posterPath": "/68cts97TtCXcAlimoAHrHlQUNfn.jpg",
       "overview": "Following Madoka's rewriting of the universe, sacrificing herself and her happy normal days to save all magical girls from the cruel fate that awaited them by wiping witches out of existence, the desp",
       "rating": 7.745
+    },
+    "blade-runner-the-final-cut": {
+      "director": "Ridley Scott",
+      "year": 1982,
+      "runtime": 118,
+      "posterPath": "/63N9uy8nd9j7Eog2axPQ8lbr3Wj.jpg",
+      "overview": "In the smog-choked dystopian Los Angeles of 2019, blade runner Rick Deckard is called out of retirement to terminate a quartet of replicants who have escaped to Earth seeking their creator for a way t",
+      "rating": 7.934
+    },
+    "megalopolis": {
+      "director": "Francis Ford Coppola",
+      "year": 2024,
+      "runtime": 138,
+      "posterPath": "/doVWgLdNyK36nEyyZgVsEWFCO1e.jpg",
+      "overview": "In a futuristic New York known as New Rome, visionary architect Cesar Catilina dreams of building \"Megalopolis,\" a utopian city that redefines society’s limits. Opposing him is the corrupt Mayor Frank",
+      "rating": 5.109
+    },
+    "moonstruck": {
+      "director": "Norman Jewison",
+      "year": 1987,
+      "runtime": 102,
+      "posterPath": "/2mnVWpvsHEHHnfvLn1NXYVvBGl5.jpg",
+      "overview": "37-year-old Italian-American widow Loretta Castorini believes she is unlucky in love, and so accepts a marriage proposal from her boyfriend Johnny, even though she doesn't love him. When she meets his",
+      "rating": 6.8
+    },
+    "horse-feathers-a-night-in-casablanca": {
+      "director": "Norman Z. McLeod",
+      "year": 1932,
+      "runtime": 68,
+      "posterPath": "/o6QDFY1EYnp2OpxgsljqA9aPpLx.jpg",
+      "overview": "Quincy Adams Wagstaff, the new president of Huxley U, hires bumblers Baravelli and Pinky to help his school win the big football game against rival Darwin U.",
+      "rating": 6.902
+    },
+    "phantom-thread-in-70mm": {
+      "director": "Paul Thomas Anderson",
+      "year": 2017,
+      "runtime": 130,
+      "posterPath": "/hgoWjp9Sh0MI97eAMZCnIoVfgvq.jpg",
+      "overview": "In 1950s London, a renowned dressmaker's meticulous lifestyle begins drastically changing as his relationship with his young muse intensifies.",
+      "rating": 7.313
+    },
+    "rumble-fish": {
+      "director": "Francis Ford Coppola",
+      "year": 1983,
+      "runtime": 94,
+      "posterPath": "/nwIUWs7cexC8Wk9c6ey8nFltAZd.jpg",
+      "overview": "Absent-minded street thug Rusty James struggles to live up to his legendary older brother's reputation, and longs for the days of gang warfare.",
+      "rating": 6.986
+    },
+    "stranger-than-paradise": {
+      "director": "Jim Jarmusch",
+      "year": 1984,
+      "runtime": 90,
+      "posterPath": "/Q9wdlNjBOti4JhAjAQXphzShw3.jpg",
+      "overview": "New York layabout Willie forms an unexpected bond with his young Hungarian cousin Eva when she pays him a surprise visit. Later, Eva moves in with their aunt in Cleveland, and Willie takes his best fr",
+      "rating": 7.152
+    },
+    "the-hudsucker-proxy": {
+      "director": "Joel Coen",
+      "year": 1994,
+      "runtime": 111,
+      "posterPath": "/bp5Kg9iT9oSXsECgDkNJVqvIrxX.jpg",
+      "overview": "A naive business graduate is installed as president of a manufacturing company as part of a stock scam.",
+      "rating": 7.06
+    },
+    "bridget-jones-s-diary": {
+      "director": "Sharon Maguire",
+      "year": 2001,
+      "runtime": 97,
+      "posterPath": "/olMTi7uCaec9Yr3Ar07D2SIja1G.jpg",
+      "overview": "Bridget Jones is an average woman struggling against expectations. As a New Year's resolution, Bridget decides to take control of her life, starting by keeping a diary in which she will always tell th",
+      "rating": 6.731
+    },
+    "rent": {
+      "director": "Chris Columbus",
+      "year": 2005,
+      "runtime": 135,
+      "posterPath": "/fomBrfOHWxlaVcjPk4yCQgIwAnh.jpg",
+      "overview": "In New York City's gritty East Village, a group of bohemians strive for success and acceptance while enduring the obstacles of poverty, illness and the AIDS epidemic.",
+      "rating": 6.837
+    },
+    "the-cat-returns-howl-s-moving-castle": {
+      "director": "Hiroyuki Morita",
+      "year": 2002,
+      "runtime": 75,
+      "posterPath": "/pqyY7IEWkCWNZ7EuRStQaJITEta.jpg",
+      "overview": "Young Haru rescues a cat from being run over, but soon learns it's no ordinary feline; it happens to be the Prince of the Cats.",
+      "rating": 7.1
     },
     "inferno-in-3d": {
       "director": "Steven C. Smith",
@@ -24559,14 +24624,6 @@
       "posterPath": "/1iEBScwr7ZWYo51ZXC27heV9pHk.jpg",
       "overview": "Documentary following global superstar LISA during a transformative year away from BLACKPINK, the K-pop phenomenon that made her one of the world's most recognizable performers. Documenting a year of ",
       "rating": 6.8
-    },
-    "ray-gunn": {
-      "director": "Brad Bird",
-      "year": 2026,
-      "runtime": 120,
-      "posterPath": "/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
-      "overview": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
-      "rating": 7.9
     },
     "metropolis": {
       "director": "Fritz Lang",
@@ -27048,39 +27105,6 @@
       "overview": "Two employees at a gift shop can barely stand one another, without realising that they are falling in love through the post as each other's anonymous pen pal.",
       "rating": 8
     },
-    "the-maltese-falcon": {
-      "director": "John Huston",
-      "year": 1941,
-      "runtime": 100,
-      "posterPath": "/bf4o6Uzw5wqLjdKwRuiDrN1xyvl.jpg",
-      "overview": "A private detective takes on a case that involves him with three eccentric criminals, a beautiful liar, and their quest for a priceless statuette.",
-      "rating": 7.699,
-      "afi100": 31,
-      "rottenTomatoes": 99,
-      "letterboxd": 4.1,
-      "reviews": [
-        {
-          "critic": "Roger Ebert",
-          "publication": "Chicago Sun-Times",
-          "quote": "The first great detective film noir, the first to show that the weights and measures of pulp fiction could produce art."
-        },
-        {
-          "critic": "Peter Bradshaw",
-          "publication": "The Guardian",
-          "quote": "A masterpiece of hardboiled cinema that remains endlessly rewatchable and quotable."
-        }
-      ],
-      "podcasts": [
-        {
-          "name": "Unspooled",
-          "episode": "The Maltese Falcon"
-        },
-        {
-          "name": "Filmspotting",
-          "episode": "John Huston Marathon: The Maltese Falcon"
-        }
-      ]
-    },
     "the-gallerist": {
       "director": "Cathy Yan",
       "year": 2026,
@@ -27168,14 +27192,6 @@
       "posterPath": "/bySCgLjkmPFuUd0ExwruObY9VHn.jpg",
       "overview": "A real estate developer returns to his old Philly neighborhood and must decide to raze or resurrect the family bar.",
       "rating": 5.1
-    },
-    "twilight": {
-      "director": "Catherine Hardwicke",
-      "year": 2008,
-      "runtime": 122,
-      "posterPath": "/3Gkb6jm6962ADUPaCBqzz9CTbn9.jpg",
-      "overview": "When Bella Swan moves to a small town in the Pacific Northwest, she falls in love with Edward Cullen, a mysterious classmate who reveals himself to be a 108-year-old vampire. Despite Edward's repeated",
-      "rating": 6.269
     },
     "tangles": {
       "director": "Leah Nelson",
