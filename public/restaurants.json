@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-27T15:49:28.344Z",
-  "lastFullScrape": "2026-12-27T15:49:28.344Z",
+  "lastUpdated": "2027-01-02T05:17:51.174Z",
+  "lastFullScrape": "2027-01-02T05:17:51.174Z",
   "newThisMonth": [
     "lielle",
     "sonmari",
@@ -1421,6 +1421,10 @@
         {
           "name": "Michelin 1 Star",
           "url": "https://guide.michelin.com/us/en/california/los-angeles/restaurants"
+        },
+        {
+          "name": "Resy Hit List",
+          "url": "https://blog.resy.com/the-hit-list/la-restaurants/"
         }
       ],
       "tags": [
@@ -1428,12 +1432,13 @@
         "tasting-menu"
       ],
       "tier": "feast",
-      "sourceCount": 1,
-      "heatScore": 2,
+      "sourceCount": 2,
+      "heatScore": 4,
       "id": "rustic-canyon-santa-monica",
       "addedDate": "2026-03-19",
       "lat": 34.025079,
-      "lng": -118.491317
+      "lng": -118.491317,
+      "reservationUrl": "https://resy.com/cities/los-angeles-ca/venues/rustic-canyon?venueId=865"
     },
     {
       "name": "Sushi Kaneyoshi",
@@ -1911,17 +1916,22 @@
         {
           "name": "Eater Heatmap",
           "url": "https://la.eater.com/maps/best-new-restaurants-los-angeles-heatmap"
+        },
+        {
+          "name": "Resy Hit List",
+          "url": "https://blog.resy.com/the-hit-list/la-restaurants/"
         }
       ],
       "tags": [],
       "tier": "feast",
-      "sourceCount": 1,
-      "heatScore": 3,
+      "sourceCount": 2,
+      "heatScore": 5,
       "id": "vandell",
       "addedDate": "2026-03-20",
       "address": "1966 Hillhurst Ave, Los Angeles, CA 90027, United States",
       "lat": 34.107271,
-      "lng": -118.287218
+      "lng": -118.287218,
+      "reservationUrl": "https://resy.com/cities/los-angeles-ca/venues/vandell?venueId=92749"
     },
     {
       "name": "Chainsaw Cafe",
